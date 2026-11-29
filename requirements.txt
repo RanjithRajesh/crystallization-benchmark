@@ -1,4 +1,4 @@
-# core pipeline (tested with Python 3.11)
+# core pipeline (tested with Python 3.13; pretrained models used Python 3.11, MiniMol Python 3.10)
 numpy==2.5.3
 pandas==3.0.5
 scikit-learn==1.9.1
@@ -7,7 +7,6 @@ rdkit==2026.9.2
 scipy==1.18.1
 statsmodels==0.15.0
 scikit-posthocs==0.18.0
-shap
 joblib==1.6.0
 matplotlib==3.11.2
 seaborn==0.13.2
