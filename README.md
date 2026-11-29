@@ -1,0 +1,51 @@
+# Crystallization outcome prediction for small organic molecules: a rigorous benchmark
+
+Code, data, splits and results for the manuscript (JCIM, in preparation).
+
+## Data
+`data/raw/pillong2017_crystallization.csv` holds the crystallization screen published by
+Pillong *et al.*, *CrystEngComm* 2017, 19, 3737 (333 molecules, 18 solvents, 15 structural clusters).
+Please cite that paper when using the data. Molecules with no tested solvent are dropped (319 remain).
+
+Label: a trial succeeds when the outcome is `XX` or `YX` (single crystals), following the original screen.
+
+* **T1 (primary):** molecule × solvent trial outcome (5,710 trials, 44.8 % positive).
+* **T2:** molecule-level, success fraction ≥ median.
+
+## Evaluation protocol
+Scaffold-grouped 5-fold CV over 10 seeds, leave-one-cluster-out (15 clusters), random CV and leave-solvent-out.
+Hyperparameters are tuned by nested grouped CV. The headline metric is the per-fold mean ROC-AUC.
+Statistics: Friedman / Nemenyi with critical difference diagrams, the Nadeau–Bengio corrected t-test with Holm correction, Wilcoxon, and Kendall's W.
+All splits are fixed in `data/splits.json`.
+
+## Reproduce (run from the repository root)
+```bash
+pip install -r requirements.txt
+python src/wp1_benchmark.py        # labels, features, splits -> data/
+python src/wp2_molecule.py         # T2 models (nested CV)
+python src/wp3_trials.py           # T1 models, seeds 0-4
+python src/wp3_trials.py ext       # T1 models, seeds 5-9
+python src/analyze.py; python src/analyze_wp3.py
+python src/wp_pillong_replay.py    # comparison with the original 50 % random-split protocol
+python src/learning_curves.py
+python src/wp6_review.py           # applicability domain, conformal prediction, purity, noise ceiling
+python src/run_pretrained.py       # TabPFN v2, Chemprop, CheMeleon, MiniMol, MolFormer, COD-vs-ZINC proxy (GPU/Apple-silicon recommended)
+python src/wp7_merge.py            # merge pretrained-model results
+python src/wp8_importance.py       # descriptor-group ablation, permutation importance, SHAP
+python src/wp9_savings.py          # experiment-saving simulation
+python src/figures.py; python src/figures2.py; python src/figures3.py
+```
+Precomputed outputs are in `results/`, `pretrained_out/` and `figures/`, so every figure and table can be checked without re-running the models.
+`src/wp1_benchmark.py` reproduces `data/` byte for byte.
+
+## Layout
+| folder | contents |
+|---|---|
+| `data/` | raw screen, processed molecules/trials, solvent descriptors (sources in `solvents_README.txt`), features, splits |
+| `src/` | all scripts |
+| `results/` | per-fold predictions, summaries, statistical tests |
+| `pretrained_out/` | outputs of `run_pretrained.py` |
+| `figures/` | all manuscript and SI figures |
+
+## License
+Code: MIT. Data: see the original publication.

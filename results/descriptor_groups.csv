@@ -1,0 +1,188 @@
+,0
+MaxAbsEStateIndex,Charge & electrotopology
+MaxEStateIndex,Charge & electrotopology
+MinAbsEStateIndex,Charge & electrotopology
+MinEStateIndex,Charge & electrotopology
+qed,Charge & electrotopology
+SPS,Charge & electrotopology
+MolWt,Size & composition
+HeavyAtomMolWt,Size & composition
+ExactMolWt,Size & composition
+NumValenceElectrons,Size & composition
+MaxPartialCharge,Charge & electrotopology
+MinPartialCharge,Charge & electrotopology
+MaxAbsPartialCharge,Charge & electrotopology
+MinAbsPartialCharge,Charge & electrotopology
+FpDensityMorgan1,Topology & shape indices
+FpDensityMorgan2,Topology & shape indices
+FpDensityMorgan3,Topology & shape indices
+BCUT2D_MWHI,Topology & shape indices
+BCUT2D_MWLOW,Topology & shape indices
+BCUT2D_CHGHI,Topology & shape indices
+BCUT2D_CHGLO,Topology & shape indices
+BCUT2D_LOGPHI,Topology & shape indices
+BCUT2D_LOGPLOW,Topology & shape indices
+BCUT2D_MRHI,Topology & shape indices
+BCUT2D_MRLOW,Topology & shape indices
+AvgIpc,Topology & shape indices
+BalabanJ,Topology & shape indices
+BertzCT,Topology & shape indices
+Chi0,Topology & shape indices
+Chi0n,Topology & shape indices
+Chi0v,Topology & shape indices
+Chi1,Topology & shape indices
+Chi1n,Topology & shape indices
+Chi1v,Topology & shape indices
+Chi2n,Topology & shape indices
+Chi2v,Topology & shape indices
+Chi3n,Topology & shape indices
+Chi3v,Topology & shape indices
+Chi4n,Topology & shape indices
+Chi4v,Topology & shape indices
+HallKierAlpha,Topology & shape indices
+Ipc,Topology & shape indices
+Kappa1,Topology & shape indices
+Kappa2,Topology & shape indices
+Kappa3,Flexibility & saturation
+LabuteASA,Size & composition
+PEOE_VSA1,Charge & electrotopology
+PEOE_VSA10,Charge & electrotopology
+PEOE_VSA11,Charge & electrotopology
+PEOE_VSA12,Charge & electrotopology
+PEOE_VSA13,Charge & electrotopology
+PEOE_VSA14,Charge & electrotopology
+PEOE_VSA2,Charge & electrotopology
+PEOE_VSA3,Charge & electrotopology
+PEOE_VSA4,Charge & electrotopology
+PEOE_VSA5,Charge & electrotopology
+PEOE_VSA6,Charge & electrotopology
+PEOE_VSA7,Charge & electrotopology
+PEOE_VSA8,Charge & electrotopology
+PEOE_VSA9,Charge & electrotopology
+SMR_VSA1,Lipophilicity & refractivity
+SMR_VSA10,Lipophilicity & refractivity
+SMR_VSA2,Lipophilicity & refractivity
+SMR_VSA3,Lipophilicity & refractivity
+SMR_VSA4,Lipophilicity & refractivity
+SMR_VSA5,Lipophilicity & refractivity
+SMR_VSA6,Lipophilicity & refractivity
+SMR_VSA7,Lipophilicity & refractivity
+SMR_VSA9,Lipophilicity & refractivity
+SlogP_VSA1,Lipophilicity & refractivity
+SlogP_VSA10,Lipophilicity & refractivity
+SlogP_VSA11,Lipophilicity & refractivity
+SlogP_VSA12,Lipophilicity & refractivity
+SlogP_VSA2,Lipophilicity & refractivity
+SlogP_VSA3,Lipophilicity & refractivity
+SlogP_VSA4,Lipophilicity & refractivity
+SlogP_VSA5,Lipophilicity & refractivity
+SlogP_VSA6,Lipophilicity & refractivity
+SlogP_VSA7,Lipophilicity & refractivity
+SlogP_VSA8,Lipophilicity & refractivity
+TPSA,Polarity & H-bonding
+EState_VSA1,Charge & electrotopology
+EState_VSA10,Charge & electrotopology
+EState_VSA2,Charge & electrotopology
+EState_VSA3,Charge & electrotopology
+EState_VSA4,Charge & electrotopology
+EState_VSA5,Charge & electrotopology
+EState_VSA6,Charge & electrotopology
+EState_VSA7,Charge & electrotopology
+EState_VSA8,Charge & electrotopology
+EState_VSA9,Charge & electrotopology
+VSA_EState1,Charge & electrotopology
+VSA_EState10,Charge & electrotopology
+VSA_EState2,Charge & electrotopology
+VSA_EState3,Charge & electrotopology
+VSA_EState4,Charge & electrotopology
+VSA_EState5,Charge & electrotopology
+VSA_EState6,Charge & electrotopology
+VSA_EState7,Charge & electrotopology
+VSA_EState8,Charge & electrotopology
+VSA_EState9,Charge & electrotopology
+FractionCSP3,Flexibility & saturation
+HeavyAtomCount,Size & composition
+NHOHCount,Polarity & H-bonding
+NOCount,Polarity & H-bonding
+NumAliphaticCarbocycles,Rings & aromaticity
+NumAliphaticHeterocycles,Rings & aromaticity
+NumAliphaticRings,Rings & aromaticity
+NumAmideBonds,Size & composition
+NumAromaticCarbocycles,Rings & aromaticity
+NumAromaticHeterocycles,Rings & aromaticity
+NumAromaticRings,Rings & aromaticity
+NumAtomStereoCenters,Stereochemistry
+NumHAcceptors,Polarity & H-bonding
+NumHDonors,Polarity & H-bonding
+NumHeteroatoms,Polarity & H-bonding
+NumHeterocycles,Size & composition
+NumRotatableBonds,Flexibility & saturation
+NumSaturatedCarbocycles,Rings & aromaticity
+NumSaturatedHeterocycles,Rings & aromaticity
+NumSaturatedRings,Rings & aromaticity
+NumUnspecifiedAtomStereoCenters,Stereochemistry
+Phi,Flexibility & saturation
+RingCount,Rings & aromaticity
+MolLogP,Lipophilicity & refractivity
+MolMR,Lipophilicity & refractivity
+fr_Al_COO,Functional-group counts
+fr_Al_OH,Functional-group counts
+fr_Al_OH_noTert,Functional-group counts
+fr_ArN,Functional-group counts
+fr_Ar_COO,Functional-group counts
+fr_Ar_N,Functional-group counts
+fr_Ar_NH,Functional-group counts
+fr_Ar_OH,Functional-group counts
+fr_COO,Functional-group counts
+fr_COO2,Functional-group counts
+fr_C_O,Functional-group counts
+fr_C_O_noCOO,Functional-group counts
+fr_C_S,Functional-group counts
+fr_Imine,Functional-group counts
+fr_NH0,Functional-group counts
+fr_NH1,Functional-group counts
+fr_NH2,Functional-group counts
+fr_Ndealkylation1,Functional-group counts
+fr_Ndealkylation2,Functional-group counts
+fr_Nhpyrrole,Functional-group counts
+fr_SH,Functional-group counts
+fr_alkyl_carbamate,Functional-group counts
+fr_alkyl_halide,Functional-group counts
+fr_allylic_oxid,Functional-group counts
+fr_amide,Functional-group counts
+fr_amidine,Functional-group counts
+fr_aniline,Functional-group counts
+fr_aryl_methyl,Functional-group counts
+fr_benzene,Functional-group counts
+fr_bicyclic,Functional-group counts
+fr_ester,Functional-group counts
+fr_ether,Functional-group counts
+fr_furan,Functional-group counts
+fr_guanido,Functional-group counts
+fr_halogen,Functional-group counts
+fr_hdrzine,Functional-group counts
+fr_imidazole,Functional-group counts
+fr_ketone,Functional-group counts
+fr_ketone_Topliss,Functional-group counts
+fr_methoxy,Functional-group counts
+fr_nitrile,Functional-group counts
+fr_nitro,Functional-group counts
+fr_nitro_arom,Functional-group counts
+fr_nitro_arom_nonortho,Functional-group counts
+fr_para_hydroxylation,Functional-group counts
+fr_phenol,Functional-group counts
+fr_phenol_noOrthoHbond,Functional-group counts
+fr_piperdine,Functional-group counts
+fr_piperzine,Functional-group counts
+fr_priamide,Functional-group counts
+fr_prisulfonamd,Functional-group counts
+fr_pyridine,Functional-group counts
+fr_sulfide,Functional-group counts
+fr_sulfonamd,Functional-group counts
+fr_sulfone,Functional-group counts
+fr_term_acetylene,Functional-group counts
+fr_tetrazole,Functional-group counts
+fr_thiazole,Functional-group counts
+fr_thiophene,Functional-group counts
+fr_unbrch_alkane,Functional-group counts
+fr_urea,Functional-group counts

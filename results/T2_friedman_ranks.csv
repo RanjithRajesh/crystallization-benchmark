@@ -1,0 +1,13 @@
+name,0
+LightGBM | rdkit2d+morgan,2.6
+LightGBM | minimol,2.9
+RF | rdkit2d+morgan,2.9
+LightGBM | rdkit2d+proxy,3.5
+TabPFNv2 | rdkit2d,4.3
+LogReg | rdkit2d+morgan,6.7
+CheMeleon | graph,7.9
+LightGBM | molformer,8.4
+kNN-Tanimoto | morgan_bit,8.8
+SVM-Tanimoto | morgan_bit,9.0
+Chemprop | graph,9.3
+MLP | rdkit2d+morgan,11.7

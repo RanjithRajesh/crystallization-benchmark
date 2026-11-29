@@ -1,0 +1,12 @@
+ref,other,diff,p,p_holm
+LightGBM | rdkit2d+morgan,MLP | rdkit2d+morgan,0.0655424546145656,0.0250813483130374,0.2758948314434114
+LightGBM | rdkit2d+morgan,Chemprop | graph,0.0422857340203688,0.1787613567187499,1.0
+LightGBM | rdkit2d+morgan,SVM-Tanimoto | morgan_bit,0.0396091051394504,0.1873486308393565,1.0
+LightGBM | rdkit2d+morgan,LightGBM | molformer,0.0309348673972919,0.2034433990551132,1.0
+LightGBM | rdkit2d+morgan,kNN-Tanimoto | morgan_bit,0.0395305603693474,0.2290034616120536,1.0
+LightGBM | rdkit2d+morgan,LogReg | rdkit2d+morgan,0.0261276442773096,0.2360928800683392,1.0
+LightGBM | rdkit2d+morgan,CheMeleon | graph,0.0289966738123598,0.2423669498789206,1.0
+LightGBM | rdkit2d+morgan,TabPFNv2 | rdkit2d,0.0089209166708092,0.5638172577983828,1.0
+LightGBM | rdkit2d+morgan,LightGBM | rdkit2d+proxy,0.0047014256085506,0.5860602998965623,1.0
+LightGBM | rdkit2d+morgan,LightGBM | minimol,0.0036320022572191,0.884917081697188,1.0
+LightGBM | rdkit2d+morgan,RF | rdkit2d+morgan,0.0008718484405018,0.9488445215740456,1.0

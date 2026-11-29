@@ -1,0 +1,1401 @@
+seed,fold,kind,group,auc
+0,0,full,all,0.7502768549280177
+0,0,drop,Charge & electrotopology,0.7081949058693245
+0,0,only,Charge & electrotopology,0.8183831672203765
+0,0,perm,Charge & electrotopology,0.21517165005537092
+0,0,drop,Flexibility & saturation,0.7807308970099668
+0,0,only,Flexibility & saturation,0.6832779623477298
+0,0,perm,Flexibility & saturation,0.0040974529346621495
+0,0,drop,Functional-group counts,0.7646733111849391
+0,0,only,Functional-group counts,0.8211517165005537
+0,0,perm,Functional-group counts,0.006644518272425204
+0,0,drop,Lipophilicity & refractivity,0.7763012181616833
+0,0,only,Lipophilicity & refractivity,0.787375415282392
+0,0,perm,Lipophilicity & refractivity,-0.01207087486157259
+0,0,drop,Polarity & H-bonding,0.7502768549280177
+0,0,only,Polarity & H-bonding,0.6805094130675525
+0,0,perm,Polarity & H-bonding,-0.008748615725359944
+0,0,drop,Rings & aromaticity,0.7397563676633444
+0,0,only,Rings & aromaticity,0.6085271317829458
+0,0,perm,Rings & aromaticity,0.0
+0,0,drop,Size & composition,0.7408637873754153
+0,0,only,Size & composition,0.579734219269103
+0,0,perm,Size & composition,-0.011738648947951314
+0,0,drop,Stereochemistry,0.7408637873754153
+0,0,only,Stereochemistry,0.7768549280177186
+0,0,perm,Stereochemistry,0.006201550387596866
+0,0,drop,Topology & shape indices,0.756921373200443
+0,0,only,Topology & shape indices,0.7652270210409745
+0,0,perm,Topology & shape indices,-0.03554817275747517
+0,1,full,all,0.6817733990147783
+0,1,drop,Charge & electrotopology,0.7073891625615764
+0,1,only,Charge & electrotopology,0.6591133004926109
+0,1,perm,Charge & electrotopology,0.019901477832512303
+0,1,drop,Flexibility & saturation,0.7004926108374385
+0,1,only,Flexibility & saturation,0.625615763546798
+0,1,perm,Flexibility & saturation,-0.0009852216748768906
+0,1,drop,Functional-group counts,0.7093596059113301
+0,1,only,Functional-group counts,0.6561576354679803
+0,1,perm,Functional-group counts,-0.0066995073891625845
+0,1,drop,Lipophilicity & refractivity,0.7044334975369458
+0,1,only,Lipophilicity & refractivity,0.6320197044334975
+0,1,perm,Lipophilicity & refractivity,-0.0189162561576355
+0,1,drop,Polarity & H-bonding,0.6945812807881774
+0,1,only,Polarity & H-bonding,0.5285714285714286
+0,1,perm,Polarity & H-bonding,-0.007881773399014835
+0,1,drop,Rings & aromaticity,0.6758620689655173
+0,1,only,Rings & aromaticity,0.6310344827586207
+0,1,perm,Rings & aromaticity,-0.002167487684729119
+0,1,drop,Size & composition,0.6847290640394089
+0,1,only,Size & composition,0.6113300492610838
+0,1,perm,Size & composition,0.00886699507389157
+0,1,drop,Stereochemistry,0.7004926108374385
+0,1,only,Stereochemistry,0.6197044334975369
+0,1,perm,Stereochemistry,0.0005911330049260588
+0,1,drop,Topology & shape indices,0.677832512315271
+0,1,only,Topology & shape indices,0.7408866995073892
+0,1,perm,Topology & shape indices,0.03113300492610833
+0,2,full,all,0.7907692307692308
+0,2,drop,Charge & electrotopology,0.7671794871794871
+0,2,only,Charge & electrotopology,0.7979487179487179
+0,2,perm,Charge & electrotopology,0.15774358974358973
+0,2,drop,Flexibility & saturation,0.7805128205128204
+0,2,only,Flexibility & saturation,0.6933333333333334
+0,2,perm,Flexibility & saturation,0.005948717948717985
+0,2,drop,Functional-group counts,0.8143589743589743
+0,2,only,Functional-group counts,0.7394871794871796
+0,2,perm,Functional-group counts,-0.021743589743589763
+0,2,drop,Lipophilicity & refractivity,0.7876923076923077
+0,2,only,Lipophilicity & refractivity,0.7892307692307692
+0,2,perm,Lipophilicity & refractivity,0.0032820512820512793
+0,2,drop,Polarity & H-bonding,0.7917948717948718
+0,2,only,Polarity & H-bonding,0.7661538461538461
+0,2,perm,Polarity & H-bonding,0.007589743589743581
+0,2,drop,Rings & aromaticity,0.7723076923076923
+0,2,only,Rings & aromaticity,0.7205128205128206
+0,2,perm,Rings & aromaticity,-0.0006153846153846398
+0,2,drop,Size & composition,0.8051282051282052
+0,2,only,Size & composition,0.597948717948718
+0,2,perm,Size & composition,-0.0032820512820513014
+0,2,drop,Stereochemistry,0.7938461538461539
+0,2,only,Stereochemistry,0.7841025641025641
+0,2,perm,Stereochemistry,0.007179487179487154
+0,2,drop,Topology & shape indices,0.7825641025641026
+0,2,only,Topology & shape indices,0.7723076923076924
+0,2,perm,Topology & shape indices,0.005948717948718008
+0,3,full,all,0.7364583333333333
+0,3,drop,Charge & electrotopology,0.7
+0,3,only,Charge & electrotopology,0.7447916666666666
+0,3,perm,Charge & electrotopology,0.036249999999999984
+0,3,drop,Flexibility & saturation,0.7135416666666666
+0,3,only,Flexibility & saturation,0.7572916666666667
+0,3,perm,Flexibility & saturation,0.008958333333333313
+0,3,drop,Functional-group counts,0.7072916666666667
+0,3,only,Functional-group counts,0.7515625
+0,3,perm,Functional-group counts,0.0031249999999999776
+0,3,drop,Lipophilicity & refractivity,0.7177083333333334
+0,3,only,Lipophilicity & refractivity,0.696875
+0,3,perm,Lipophilicity & refractivity,-0.0006250000000000089
+0,3,drop,Polarity & H-bonding,0.7322916666666667
+0,3,only,Polarity & H-bonding,0.7723958333333333
+0,3,perm,Polarity & H-bonding,0.015416666666666634
+0,3,drop,Rings & aromaticity,0.7354166666666666
+0,3,only,Rings & aromaticity,0.5411458333333334
+0,3,perm,Rings & aromaticity,0.0029166666666666785
+0,3,drop,Size & composition,0.7416666666666666
+0,3,only,Size & composition,0.7083333333333334
+0,3,perm,Size & composition,0.005416666666666692
+0,3,drop,Stereochemistry,0.7010416666666666
+0,3,only,Stereochemistry,0.6958333333333333
+0,3,perm,Stereochemistry,0.00791666666666666
+0,3,drop,Topology & shape indices,0.7500000000000001
+0,3,only,Topology & shape indices,0.6468750000000001
+0,3,perm,Topology & shape indices,-0.000416666666666643
+0,4,full,all,0.7457894736842106
+0,4,drop,Charge & electrotopology,0.7489473684210527
+0,4,only,Charge & electrotopology,0.75
+0,4,perm,Charge & electrotopology,0.06368421052631579
+0,4,drop,Flexibility & saturation,0.746842105263158
+0,4,only,Flexibility & saturation,0.756842105263158
+0,4,perm,Flexibility & saturation,0.0053684210526316
+0,4,drop,Functional-group counts,0.7552631578947369
+0,4,only,Functional-group counts,0.7842105263157895
+0,4,perm,Functional-group counts,-0.0005263157894736636
+0,4,drop,Lipophilicity & refractivity,0.7447368421052631
+0,4,only,Lipophilicity & refractivity,0.7310526315789475
+0,4,perm,Lipophilicity & refractivity,-0.0064210526315789055
+0,4,drop,Polarity & H-bonding,0.761578947368421
+0,4,only,Polarity & H-bonding,0.8152631578947368
+0,4,perm,Polarity & H-bonding,0.005789473684210544
+0,4,drop,Rings & aromaticity,0.7468421052631579
+0,4,only,Rings & aromaticity,0.5010526315789474
+0,4,perm,Rings & aromaticity,0.0005263157894737525
+0,4,drop,Size & composition,0.7552631578947369
+0,4,only,Size & composition,0.7431578947368421
+0,4,perm,Size & composition,0.0036842105263158232
+0,4,drop,Stereochemistry,0.7426315789473684
+0,4,only,Stereochemistry,0.6336842105263157
+0,4,perm,Stereochemistry,0.008947368421052681
+0,4,drop,Topology & shape indices,0.7784210526315789
+0,4,only,Topology & shape indices,0.7047368421052632
+0,4,perm,Topology & shape indices,-0.037789473684210505
+1,0,full,all,0.72165991902834
+1,0,drop,Charge & electrotopology,0.7322874493927125
+1,0,only,Charge & electrotopology,0.7530364372469636
+1,0,perm,Charge & electrotopology,0.10991902834008091
+1,0,drop,Flexibility & saturation,0.7388663967611335
+1,0,only,Flexibility & saturation,0.7651821862348177
+1,0,perm,Flexibility & saturation,0.0026315789473683403
+1,0,drop,Functional-group counts,0.7454453441295547
+1,0,only,Functional-group counts,0.8213562753036437
+1,0,perm,Functional-group counts,0.002834008097165963
+1,0,drop,Lipophilicity & refractivity,0.7439271255060729
+1,0,only,Lipophilicity & refractivity,0.7312753036437246
+1,0,perm,Lipophilicity & refractivity,-0.012955465587044612
+1,0,drop,Polarity & H-bonding,0.7216599190283401
+1,0,only,Polarity & H-bonding,0.6093117408906883
+1,0,perm,Polarity & H-bonding,-0.004453441295546567
+1,0,drop,Rings & aromaticity,0.7252024291497976
+1,0,only,Rings & aromaticity,0.5161943319838056
+1,0,perm,Rings & aromaticity,-0.0013157894736842701
+1,0,drop,Size & composition,0.729251012145749
+1,0,only,Size & composition,0.6568825910931174
+1,0,perm,Size & composition,-0.004149797570850255
+1,0,drop,Stereochemistry,0.7135627530364372
+1,0,only,Stereochemistry,0.785425101214575
+1,0,perm,Stereochemistry,0.014271255060728705
+1,0,drop,Topology & shape indices,0.7332995951417005
+1,0,only,Topology & shape indices,0.7651821862348178
+1,0,perm,Topology & shape indices,0.001821862348178116
+1,1,full,all,0.7458128078817734
+1,1,drop,Charge & electrotopology,0.723152709359606
+1,1,only,Charge & electrotopology,0.7152709359605911
+1,1,perm,Charge & electrotopology,0.09773399014778324
+1,1,drop,Flexibility & saturation,0.7133004926108375
+1,1,only,Flexibility & saturation,0.6443349753694582
+1,1,perm,Flexibility & saturation,-0.005911330049261099
+1,1,drop,Functional-group counts,0.7330049261083743
+1,1,only,Functional-group counts,0.6881773399014779
+1,1,perm,Functional-group counts,-0.004137931034482745
+1,1,drop,Lipophilicity & refractivity,0.7369458128078817
+1,1,only,Lipophilicity & refractivity,0.6211822660098523
+1,1,perm,Lipophilicity & refractivity,-0.012413793103448256
+1,1,drop,Polarity & H-bonding,0.723152709359606
+1,1,only,Polarity & H-bonding,0.6487684729064038
+1,1,perm,Polarity & H-bonding,0.005714285714285672
+1,1,drop,Rings & aromaticity,0.7300492610837438
+1,1,only,Rings & aromaticity,0.6620689655172414
+1,1,perm,Rings & aromaticity,0.00039408866995076507
+1,1,drop,Size & composition,0.7399014778325123
+1,1,only,Size & composition,0.6197044334975369
+1,1,perm,Size & composition,-0.00019704433497536034
+1,1,drop,Stereochemistry,0.7310344827586207
+1,1,only,Stereochemistry,0.6049261083743842
+1,1,perm,Stereochemistry,0.0041379310344827665
+1,1,drop,Topology & shape indices,0.7596059113300493
+1,1,only,Topology & shape indices,0.7014778325123153
+1,1,perm,Topology & shape indices,0.012610837438423683
+1,2,full,all,0.7692307692307693
+1,2,drop,Charge & electrotopology,0.7528205128205129
+1,2,only,Charge & electrotopology,0.6841025641025642
+1,2,perm,Charge & electrotopology,0.10605128205128209
+1,2,drop,Flexibility & saturation,0.7876923076923077
+1,2,only,Flexibility & saturation,0.663076923076923
+1,2,perm,Flexibility & saturation,-0.001230769230769213
+1,2,drop,Functional-group counts,0.7917948717948718
+1,2,only,Functional-group counts,0.7164102564102564
+1,2,perm,Functional-group counts,-0.007999999999999962
+1,2,drop,Lipophilicity & refractivity,0.7702564102564102
+1,2,only,Lipophilicity & refractivity,0.7517948717948718
+1,2,perm,Lipophilicity & refractivity,-0.0038974358974358525
+1,2,drop,Polarity & H-bonding,0.7476923076923078
+1,2,only,Polarity & H-bonding,0.7046153846153846
+1,2,perm,Polarity & H-bonding,0.021948717948718
+1,2,drop,Rings & aromaticity,0.7456410256410257
+1,2,only,Rings & aromaticity,0.6266666666666667
+1,2,perm,Rings & aromaticity,0.0
+1,2,drop,Size & composition,0.7764102564102565
+1,2,only,Size & composition,0.6312820512820512
+1,2,perm,Size & composition,0.0006153846153846398
+1,2,drop,Stereochemistry,0.7815384615384616
+1,2,only,Stereochemistry,0.7548717948717949
+1,2,perm,Stereochemistry,0.008000000000000007
+1,2,drop,Topology & shape indices,0.7517948717948718
+1,2,only,Topology & shape indices,0.7333333333333333
+1,2,perm,Topology & shape indices,0.09682051282051282
+1,3,full,all,0.7309941520467835
+1,3,drop,Charge & electrotopology,0.6935672514619884
+1,3,only,Charge & electrotopology,0.7906432748538011
+1,3,perm,Charge & electrotopology,-0.0044444444444445615
+1,3,drop,Flexibility & saturation,0.7251461988304093
+1,3,only,Flexibility & saturation,0.6988304093567252
+1,3,perm,Flexibility & saturation,0.009590643274853728
+1,3,drop,Functional-group counts,0.7309941520467835
+1,3,only,Functional-group counts,0.7350877192982457
+1,3,perm,Functional-group counts,0.004912280701754312
+1,3,drop,Lipophilicity & refractivity,0.7801169590643274
+1,3,only,Lipophilicity & refractivity,0.6619883040935672
+1,3,perm,Lipophilicity & refractivity,-0.05146198830409365
+1,3,drop,Polarity & H-bonding,0.7555555555555555
+1,3,only,Polarity & H-bonding,0.7087719298245614
+1,3,perm,Polarity & H-bonding,0.014035087719298133
+1,3,drop,Rings & aromaticity,0.736842105263158
+1,3,only,Rings & aromaticity,0.6456140350877192
+1,3,perm,Rings & aromaticity,-0.0007017543859649588
+1,3,drop,Size & composition,0.7216374269005847
+1,3,only,Size & composition,0.7239766081871345
+1,3,perm,Size & composition,-0.0056140350877194045
+1,3,drop,Stereochemistry,0.743859649122807
+1,3,only,Stereochemistry,0.6871345029239766
+1,3,perm,Stereochemistry,0.002807017543859569
+1,3,drop,Topology & shape indices,0.7590643274853801
+1,3,only,Topology & shape indices,0.6783625730994152
+1,3,perm,Topology & shape indices,0.006315789473684119
+1,4,full,all,0.8152631578947369
+1,4,drop,Charge & electrotopology,0.8005263157894736
+1,4,only,Charge & electrotopology,0.8215789473684211
+1,4,perm,Charge & electrotopology,0.054421052631579016
+1,4,drop,Flexibility & saturation,0.8236842105263158
+1,4,only,Flexibility & saturation,0.7231578947368421
+1,4,perm,Flexibility & saturation,-0.0041052631578946345
+1,4,drop,Functional-group counts,0.7942105263157895
+1,4,only,Functional-group counts,0.85
+1,4,perm,Functional-group counts,0.008947368421052749
+1,4,drop,Lipophilicity & refractivity,0.8184210526315789
+1,4,only,Lipophilicity & refractivity,0.7605263157894737
+1,4,perm,Lipophilicity & refractivity,0.005157894736842139
+1,4,drop,Polarity & H-bonding,0.8005263157894736
+1,4,only,Polarity & H-bonding,0.8194736842105264
+1,4,perm,Polarity & H-bonding,0.00936842105263167
+1,4,drop,Rings & aromaticity,0.8026315789473684
+1,4,only,Rings & aromaticity,0.6626315789473685
+1,4,perm,Rings & aromaticity,0.0006315789473684497
+1,4,drop,Size & composition,0.7584210526315789
+1,4,only,Size & composition,0.8068421052631579
+1,4,perm,Size & composition,-0.005368421052631555
+1,4,drop,Stereochemistry,0.7921052631578946
+1,4,only,Stereochemistry,0.6842105263157894
+1,4,perm,Stereochemistry,0.004421052631578992
+1,4,drop,Topology & shape indices,0.8036842105263158
+1,4,only,Topology & shape indices,0.773157894736842
+1,4,perm,Topology & shape indices,0.02284210526315795
+2,0,full,all,0.6981981981981983
+2,0,drop,Charge & electrotopology,0.6491491491491491
+2,0,only,Charge & electrotopology,0.7227227227227228
+2,0,perm,Charge & electrotopology,0.07437437437437441
+2,0,drop,Flexibility & saturation,0.6981981981981982
+2,0,only,Flexibility & saturation,0.7122122122122123
+2,0,perm,Flexibility & saturation,0.0011011011011011762
+2,0,drop,Functional-group counts,0.6921921921921922
+2,0,only,Functional-group counts,0.7742742742742742
+2,0,perm,Functional-group counts,0.007007007007007094
+2,0,drop,Lipophilicity & refractivity,0.6841841841841841
+2,0,only,Lipophilicity & refractivity,0.7417417417417418
+2,0,perm,Lipophilicity & refractivity,0.0025025025025025684
+2,0,drop,Polarity & H-bonding,0.6876876876876877
+2,0,only,Polarity & H-bonding,0.6161161161161162
+2,0,perm,Polarity & H-bonding,-0.0003003003003002602
+2,0,drop,Rings & aromaticity,0.6891891891891891
+2,0,only,Rings & aromaticity,0.5965965965965966
+2,0,perm,Rings & aromaticity,0.002302302302302395
+2,0,drop,Size & composition,0.6841841841841841
+2,0,only,Size & composition,0.6916916916916916
+2,0,perm,Size & composition,-0.004704704704704632
+2,0,drop,Stereochemistry,0.7057057057057058
+2,0,only,Stereochemistry,0.7047047047047048
+2,0,perm,Stereochemistry,0.00710710710710718
+2,0,drop,Topology & shape indices,0.7427427427427428
+2,0,only,Topology & shape indices,0.6586586586586587
+2,0,perm,Topology & shape indices,-0.03613613613613609
+2,1,full,all,0.703125
+2,1,drop,Charge & electrotopology,0.7119140625
+2,1,only,Charge & electrotopology,0.65234375
+2,1,perm,Charge & electrotopology,-0.0029296875
+2,1,drop,Flexibility & saturation,0.69140625
+2,1,only,Flexibility & saturation,0.662109375
+2,1,perm,Flexibility & saturation,0.0177734375
+2,1,drop,Functional-group counts,0.716796875
+2,1,only,Functional-group counts,0.60205078125
+2,1,perm,Functional-group counts,-0.0228515625
+2,1,drop,Lipophilicity & refractivity,0.708984375
+2,1,only,Lipophilicity & refractivity,0.587890625
+2,1,perm,Lipophilicity & refractivity,0.01328125
+2,1,drop,Polarity & H-bonding,0.69921875
+2,1,only,Polarity & H-bonding,0.55810546875
+2,1,perm,Polarity & H-bonding,0.0005859375
+2,1,drop,Rings & aromaticity,0.7158203125
+2,1,only,Rings & aromaticity,0.564453125
+2,1,perm,Rings & aromaticity,0.0
+2,1,drop,Size & composition,0.6982421875
+2,1,only,Size & composition,0.63818359375
+2,1,perm,Size & composition,0.010546875
+2,1,drop,Stereochemistry,0.69921875
+2,1,only,Stereochemistry,0.6220703125
+2,1,perm,Stereochemistry,-0.000390625
+2,1,drop,Topology & shape indices,0.6689453125
+2,1,only,Topology & shape indices,0.693359375
+2,1,perm,Topology & shape indices,0.0666015625
+2,2,full,all,0.7458333333333332
+2,2,drop,Charge & electrotopology,0.7291666666666667
+2,2,only,Charge & electrotopology,0.7572916666666666
+2,2,perm,Charge & electrotopology,0.06854166666666657
+2,2,drop,Flexibility & saturation,0.7364583333333333
+2,2,only,Flexibility & saturation,0.6411458333333333
+2,2,perm,Flexibility & saturation,0.009374999999999889
+2,2,drop,Functional-group counts,0.7697916666666667
+2,2,only,Functional-group counts,0.7208333333333334
+2,2,perm,Functional-group counts,-0.006666666666666732
+2,2,drop,Lipophilicity & refractivity,0.734375
+2,2,only,Lipophilicity & refractivity,0.7317708333333333
+2,2,perm,Lipophilicity & refractivity,-0.007500000000000129
+2,2,drop,Polarity & H-bonding,0.7739583333333333
+2,2,only,Polarity & H-bonding,0.6812499999999999
+2,2,perm,Polarity & H-bonding,0.04770833333333324
+2,2,drop,Rings & aromaticity,0.7479166666666668
+2,2,only,Rings & aromaticity,0.6552083333333333
+2,2,perm,Rings & aromaticity,0.00041666666666659855
+2,2,drop,Size & composition,0.7458333333333333
+2,2,only,Size & composition,0.5984375
+2,2,perm,Size & composition,-0.009791666666666754
+2,2,drop,Stereochemistry,0.740625
+2,2,only,Stereochemistry,0.7359375
+2,2,perm,Stereochemistry,0.010416666666666541
+2,2,drop,Topology & shape indices,0.7333333333333334
+2,2,only,Topology & shape indices,0.7135416666666665
+2,2,perm,Topology & shape indices,-0.011250000000000093
+2,3,full,all,0.8023391812865497
+2,3,drop,Charge & electrotopology,0.7789473684210526
+2,3,only,Charge & electrotopology,0.8222222222222222
+2,3,perm,Charge & electrotopology,0.06175438596491227
+2,3,drop,Flexibility & saturation,0.8128654970760234
+2,3,only,Flexibility & saturation,0.7421052631578948
+2,3,perm,Flexibility & saturation,-0.0014035087719298732
+2,3,drop,Functional-group counts,0.8035087719298246
+2,3,only,Functional-group counts,0.7871345029239766
+2,3,perm,Functional-group counts,0.000467836257309906
+2,3,drop,Lipophilicity & refractivity,0.8128654970760234
+2,3,only,Lipophilicity & refractivity,0.8116959064327486
+2,3,perm,Lipophilicity & refractivity,-0.00280701754385968
+2,3,drop,Polarity & H-bonding,0.7964912280701755
+2,3,only,Polarity & H-bonding,0.8274853801169592
+2,3,perm,Polarity & H-bonding,0.007017543859649056
+2,3,drop,Rings & aromaticity,0.8140350877192983
+2,3,only,Rings & aromaticity,0.632748538011696
+2,3,perm,Rings & aromaticity,-0.0004678362573099726
+2,3,drop,Size & composition,0.7941520467836257
+2,3,only,Size & composition,0.7280701754385965
+2,3,perm,Size & composition,0.00654970760233915
+2,3,drop,Stereochemistry,0.7941520467836258
+2,3,only,Stereochemistry,0.764327485380117
+2,3,perm,Stereochemistry,0.002105263157894721
+2,3,drop,Topology & shape indices,0.8070175438596492
+2,3,only,Topology & shape indices,0.7380116959064328
+2,3,perm,Topology & shape indices,-0.004210526315789465
+2,4,full,all,0.7291666666666667
+2,4,drop,Charge & electrotopology,0.6928418803418803
+2,4,only,Charge & electrotopology,0.765491452991453
+2,4,perm,Charge & electrotopology,0.0439102564102565
+2,4,drop,Flexibility & saturation,0.6896367521367522
+2,4,only,Flexibility & saturation,0.7361111111111112
+2,4,perm,Flexibility & saturation,-0.0045940170940170335
+2,4,drop,Functional-group counts,0.7077991452991454
+2,4,only,Functional-group counts,0.7932692307692307
+2,4,perm,Functional-group counts,0.003418803418803451
+2,4,drop,Lipophilicity & refractivity,0.719551282051282
+2,4,only,Lipophilicity & refractivity,0.7024572649572649
+2,4,perm,Lipophilicity & refractivity,-0.006944444444444397
+2,4,drop,Polarity & H-bonding,0.7088675213675214
+2,4,only,Polarity & H-bonding,0.8151709401709402
+2,4,perm,Polarity & H-bonding,0.04241452991453001
+2,4,drop,Rings & aromaticity,0.7099358974358975
+2,4,only,Rings & aromaticity,0.6063034188034189
+2,4,perm,Rings & aromaticity,-0.0010683760683760646
+2,4,drop,Size & composition,0.7077991452991452
+2,4,only,Size & composition,0.7067307692307692
+2,4,perm,Size & composition,-0.004807692307692268
+2,4,drop,Stereochemistry,0.7056623931623932
+2,4,only,Stereochemistry,0.7889957264957266
+2,4,perm,Stereochemistry,0.005128205128205177
+2,4,drop,Topology & shape indices,0.7537393162393162
+2,4,only,Topology & shape indices,0.6629273504273505
+2,4,perm,Topology & shape indices,-0.03386752136752132
+3,0,full,all,0.7611336032388665
+3,0,drop,Charge & electrotopology,0.6988866396761133
+3,0,only,Charge & electrotopology,0.7651821862348178
+3,0,perm,Charge & electrotopology,0.14878542510121467
+3,0,drop,Flexibility & saturation,0.7596153846153846
+3,0,only,Flexibility & saturation,0.8031376518218623
+3,0,perm,Flexibility & saturation,0.004757085020242946
+3,0,drop,Functional-group counts,0.7494939271255061
+3,0,only,Functional-group counts,0.8066801619433198
+3,0,perm,Functional-group counts,0.01123481781376523
+3,0,drop,Lipophilicity & refractivity,0.7302631578947367
+3,0,only,Lipophilicity & refractivity,0.7327935222672064
+3,0,perm,Lipophilicity & refractivity,0.014170040485830038
+3,0,drop,Polarity & H-bonding,0.7393724696356274
+3,0,only,Polarity & H-bonding,0.6422064777327935
+3,0,perm,Polarity & H-bonding,0.010526315789473762
+3,0,drop,Rings & aromaticity,0.7332995951417004
+3,0,only,Rings & aromaticity,0.6659919028340081
+3,0,perm,Rings & aromaticity,0.0006072874493927794
+3,0,drop,Size & composition,0.7216599190283401
+3,0,only,Size & composition,0.5946356275303644
+3,0,perm,Size & composition,0.0003036437246964452
+3,0,drop,Stereochemistry,0.7358299595141701
+3,0,only,Stereochemistry,0.7990890688259109
+3,0,perm,Stereochemistry,0.011133603238866497
+3,0,drop,Topology & shape indices,0.7626518218623483
+3,0,only,Topology & shape indices,0.6609311740890689
+3,0,perm,Topology & shape indices,-0.04797570850202422
+3,1,full,all,0.791497975708502
+3,1,drop,Charge & electrotopology,0.7393724696356275
+3,1,only,Charge & electrotopology,0.7722672064777328
+3,1,perm,Charge & electrotopology,0.11801619433198376
+3,1,drop,Flexibility & saturation,0.7732793522267206
+3,1,only,Flexibility & saturation,0.6376518218623481
+3,1,perm,Flexibility & saturation,0.0012145748987854254
+3,1,drop,Functional-group counts,0.7965587044534413
+3,1,only,Functional-group counts,0.7742914979757085
+3,1,perm,Functional-group counts,-0.0012145748987854477
+3,1,drop,Lipophilicity & refractivity,0.8056680161943319
+3,1,only,Lipophilicity & refractivity,0.6624493927125507
+3,1,perm,Lipophilicity & refractivity,-0.0016194331983806042
+3,1,drop,Polarity & H-bonding,0.7844129554655871
+3,1,only,Polarity & H-bonding,0.7034412955465588
+3,1,perm,Polarity & H-bonding,0.014170040485829904
+3,1,drop,Rings & aromaticity,0.7651821862348178
+3,1,only,Rings & aromaticity,0.6771255060728745
+3,1,perm,Rings & aromaticity,-0.0008097165991902911
+3,1,drop,Size & composition,0.7854251012145749
+3,1,only,Size & composition,0.6791497975708503
+3,1,perm,Size & composition,0.0016194331983805598
+3,1,drop,Stereochemistry,0.7651821862348179
+3,1,only,Stereochemistry,0.7019230769230769
+3,1,perm,Stereochemistry,0.004251012145748967
+3,1,drop,Topology & shape indices,0.8097165991902834
+3,1,only,Topology & shape indices,0.6578947368421053
+3,1,perm,Topology & shape indices,0.03340080971659913
+3,2,full,all,0.7166666666666667
+3,2,drop,Charge & electrotopology,0.6852941176470589
+3,2,only,Charge & electrotopology,0.7029411764705883
+3,2,perm,Charge & electrotopology,0.07196078431372548
+3,2,drop,Flexibility & saturation,0.7068627450980391
+3,2,only,Flexibility & saturation,0.6147058823529412
+3,2,perm,Flexibility & saturation,-0.00470588235294116
+3,2,drop,Functional-group counts,0.7362745098039216
+3,2,only,Functional-group counts,0.6980392156862746
+3,2,perm,Functional-group counts,-0.00666666666666671
+3,2,drop,Lipophilicity & refractivity,0.707843137254902
+3,2,only,Lipophilicity & refractivity,0.6813725490196079
+3,2,perm,Lipophilicity & refractivity,-0.0025490196078431283
+3,2,drop,Polarity & H-bonding,0.7107843137254902
+3,2,only,Polarity & H-bonding,0.6897058823529412
+3,2,perm,Polarity & H-bonding,0.006078431372549042
+3,2,drop,Rings & aromaticity,0.7117647058823529
+3,2,only,Rings & aromaticity,0.6642156862745098
+3,2,perm,Rings & aromaticity,0.0
+3,2,drop,Size & composition,0.7098039215686275
+3,2,only,Size & composition,0.5818627450980393
+3,2,perm,Size & composition,-0.011176470588235298
+3,2,drop,Stereochemistry,0.7196078431372549
+3,2,only,Stereochemistry,0.638235294117647
+3,2,perm,Stereochemistry,0.0033333333333333435
+3,2,drop,Topology & shape indices,0.703921568627451
+3,2,only,Topology & shape indices,0.6980392156862745
+3,2,perm,Topology & shape indices,0.03294117647058827
+3,3,full,all,0.7345029239766082
+3,3,drop,Charge & electrotopology,0.735672514619883
+3,3,only,Charge & electrotopology,0.7672514619883042
+3,3,perm,Charge & electrotopology,0.037192982456140354
+3,3,drop,Flexibility & saturation,0.7614035087719299
+3,3,only,Flexibility & saturation,0.6526315789473685
+3,3,perm,Flexibility & saturation,-0.002807017543859658
+3,3,drop,Functional-group counts,0.7321637426900585
+3,3,only,Functional-group counts,0.775438596491228
+3,3,perm,Functional-group counts,-0.00350877192982455
+3,3,drop,Lipophilicity & refractivity,0.7426900584795322
+3,3,only,Lipophilicity & refractivity,0.7321637426900585
+3,3,perm,Lipophilicity & refractivity,-0.008654970760233938
+3,3,drop,Polarity & H-bonding,0.7380116959064328
+3,3,only,Polarity & H-bonding,0.7228070175438597
+3,3,perm,Polarity & H-bonding,-0.001403508771929829
+3,3,drop,Rings & aromaticity,0.7076023391812865
+3,3,only,Rings & aromaticity,0.5847953216374269
+3,3,perm,Rings & aromaticity,0.0007017543859649366
+3,3,drop,Size & composition,0.7204678362573098
+3,3,only,Size & composition,0.7198830409356726
+3,3,perm,Size & composition,0.003040935672514666
+3,3,drop,Stereochemistry,0.7450292397660819
+3,3,only,Stereochemistry,0.6842105263157895
+3,3,perm,Stereochemistry,0.006549707602339217
+3,3,drop,Topology & shape indices,0.7239766081871346
+3,3,only,Topology & shape indices,0.6865497076023392
+3,3,perm,Topology & shape indices,0.007017543859649145
+3,4,full,all,0.7103260869565218
+3,4,drop,Charge & electrotopology,0.7211956521739131
+3,4,only,Charge & electrotopology,0.6820652173913043
+3,4,perm,Charge & electrotopology,0.04250000000000005
+3,4,drop,Flexibility & saturation,0.6951086956521738
+3,4,only,Flexibility & saturation,0.7690217391304348
+3,4,perm,Flexibility & saturation,0.013369565217391344
+3,4,drop,Functional-group counts,0.6983695652173912
+3,4,only,Functional-group counts,0.7070652173913043
+3,4,perm,Functional-group counts,0.0007608695652173703
+3,4,drop,Lipophilicity & refractivity,0.6929347826086957
+3,4,only,Lipophilicity & refractivity,0.7233695652173913
+3,4,perm,Lipophilicity & refractivity,0.0027173913043478494
+3,4,drop,Polarity & H-bonding,0.6766304347826086
+3,4,only,Polarity & H-bonding,0.7168478260869564
+3,4,perm,Polarity & H-bonding,0.02119565217391308
+3,4,drop,Rings & aromaticity,0.6820652173913043
+3,4,only,Rings & aromaticity,0.5092391304347826
+3,4,perm,Rings & aromaticity,0.0016304347826087361
+3,4,drop,Size & composition,0.6983695652173914
+3,4,only,Size & composition,0.7005434782608695
+3,4,perm,Size & composition,0.00836956521739136
+3,4,drop,Stereochemistry,0.7103260869565218
+3,4,only,Stereochemistry,0.6027173913043479
+3,4,perm,Stereochemistry,0.011956521739130487
+3,4,drop,Topology & shape indices,0.7092391304347826
+3,4,only,Topology & shape indices,0.6831521739130435
+3,4,perm,Topology & shape indices,0.004021739130434798
+4,0,full,all,0.7857142857142857
+4,0,drop,Charge & electrotopology,0.7283549783549784
+4,0,only,Charge & electrotopology,0.8376623376623377
+4,0,perm,Charge & electrotopology,0.15454545454545454
+4,0,drop,Flexibility & saturation,0.7987012987012986
+4,0,only,Flexibility & saturation,0.7765151515151516
+4,0,perm,Flexibility & saturation,0.0041125541125541345
+4,0,drop,Functional-group counts,0.7835497835497836
+4,0,only,Functional-group counts,0.8668831168831169
+4,0,perm,Functional-group counts,0.00140692640692639
+4,0,drop,Lipophilicity & refractivity,0.7992424242424242
+4,0,only,Lipophilicity & refractivity,0.7835497835497836
+4,0,perm,Lipophilicity & refractivity,-0.0010822510822511068
+4,0,drop,Polarity & H-bonding,0.7840909090909091
+4,0,only,Polarity & H-bonding,0.6807359307359306
+4,0,perm,Polarity & H-bonding,0.0016233766233766378
+4,0,drop,Rings & aromaticity,0.7938311688311688
+4,0,only,Rings & aromaticity,0.49188311688311687
+4,0,perm,Rings & aromaticity,-0.0008658008658008586
+4,0,drop,Size & composition,0.7949134199134199
+4,0,only,Size & composition,0.6845238095238095
+4,0,perm,Size & composition,-0.00714285714285714
+4,0,drop,Stereochemistry,0.7922077922077922
+4,0,only,Stereochemistry,0.8133116883116882
+4,0,perm,Stereochemistry,0.009090909090909061
+4,0,drop,Topology & shape indices,0.8176406926406926
+4,0,only,Topology & shape indices,0.751082251082251
+4,0,perm,Topology & shape indices,-0.04567099567099566
+4,1,full,all,0.7970443349753695
+4,1,drop,Charge & electrotopology,0.7359605911330049
+4,1,only,Charge & electrotopology,0.7576354679802956
+4,1,perm,Charge & electrotopology,0.06935960591133014
+4,1,drop,Flexibility & saturation,0.7822660098522167
+4,1,only,Flexibility & saturation,0.765024630541872
+4,1,perm,Flexibility & saturation,0.004334975369458172
+4,1,drop,Functional-group counts,0.7862068965517242
+4,1,only,Functional-group counts,0.816256157635468
+4,1,perm,Functional-group counts,0.002364532019704457
+4,1,drop,Lipophilicity & refractivity,0.7724137931034483
+4,1,only,Lipophilicity & refractivity,0.6438423645320197
+4,1,perm,Lipophilicity & refractivity,-0.005123152709359524
+4,1,drop,Polarity & H-bonding,0.7990147783251231
+4,1,only,Polarity & H-bonding,0.6995073891625615
+4,1,perm,Polarity & H-bonding,0.013596059113300552
+4,1,drop,Rings & aromaticity,0.7704433497536947
+4,1,only,Rings & aromaticity,0.703448275862069
+4,1,perm,Rings & aromaticity,0.0005911330049261476
+4,1,drop,Size & composition,0.7704433497536947
+4,1,only,Size & composition,0.7241379310344827
+4,1,perm,Size & composition,0.007684729064039453
+4,1,drop,Stereochemistry,0.7428571428571429
+4,1,only,Stereochemistry,0.7
+4,1,perm,Stereochemistry,0.012413793103448301
+4,1,drop,Topology & shape indices,0.819704433497537
+4,1,only,Topology & shape indices,0.7044334975369457
+4,1,perm,Topology & shape indices,0.0151724137931035
+4,2,full,all,0.7261538461538463
+4,2,drop,Charge & electrotopology,0.7035897435897436
+4,2,only,Charge & electrotopology,0.7046153846153846
+4,2,perm,Charge & electrotopology,0.08041025641025648
+4,2,drop,Flexibility & saturation,0.7066666666666667
+4,2,only,Flexibility & saturation,0.5507692307692307
+4,2,perm,Flexibility & saturation,-0.0016410256410255507
+4,2,drop,Functional-group counts,0.7405128205128205
+4,2,only,Functional-group counts,0.6882051282051282
+4,2,perm,Functional-group counts,-0.0051282051282050215
+4,2,drop,Lipophilicity & refractivity,0.7364102564102564
+4,2,only,Lipophilicity & refractivity,0.6830769230769231
+4,2,perm,Lipophilicity & refractivity,0.008615384615384691
+4,2,drop,Polarity & H-bonding,0.721025641025641
+4,2,only,Polarity & H-bonding,0.7030769230769232
+4,2,perm,Polarity & H-bonding,0.014153846153846229
+4,2,drop,Rings & aromaticity,0.7220512820512821
+4,2,only,Rings & aromaticity,0.6189743589743589
+4,2,perm,Rings & aromaticity,0.0008205128205128753
+4,2,drop,Size & composition,0.7128205128205128
+4,2,only,Size & composition,0.5194871794871795
+4,2,perm,Size & composition,0.0045128205128206035
+4,2,drop,Stereochemistry,0.7292307692307692
+4,2,only,Stereochemistry,0.6487179487179487
+4,2,perm,Stereochemistry,0.0059487179487180296
+4,2,drop,Topology & shape indices,0.6984615384615385
+4,2,only,Topology & shape indices,0.6902564102564103
+4,2,perm,Topology & shape indices,0.03384615384615395
+4,3,full,all,0.6884057971014492
+4,3,drop,Charge & electrotopology,0.677536231884058
+4,3,only,Charge & electrotopology,0.7077294685990339
+4,3,perm,Charge & electrotopology,0.01473429951690819
+4,3,drop,Flexibility & saturation,0.6871980676328503
+4,3,only,Flexibility & saturation,0.6672705314009661
+4,3,perm,Flexibility & saturation,0.006038647342995152
+4,3,drop,Functional-group counts,0.677536231884058
+4,3,only,Functional-group counts,0.6570048309178744
+4,3,perm,Functional-group counts,-0.00797101449275368
+4,3,drop,Lipophilicity & refractivity,0.677536231884058
+4,3,only,Lipophilicity & refractivity,0.6799516908212561
+4,3,perm,Lipophilicity & refractivity,-0.010628019323671545
+4,3,drop,Polarity & H-bonding,0.6570048309178744
+4,3,only,Polarity & H-bonding,0.6672705314009661
+4,3,perm,Polarity & H-bonding,0.009903381642512032
+4,3,drop,Rings & aromaticity,0.6763285024154589
+4,3,only,Rings & aromaticity,0.6286231884057971
+4,3,perm,Rings & aromaticity,-0.0016908212560386548
+4,3,drop,Size & composition,0.6956521739130435
+4,3,only,Size & composition,0.7415458937198067
+4,3,perm,Size & composition,-0.005072463768115964
+4,3,drop,Stereochemistry,0.677536231884058
+4,3,only,Stereochemistry,0.6461352657004831
+4,3,perm,Stereochemistry,0.0033816425120772875
+4,3,drop,Topology & shape indices,0.6871980676328503
+4,3,only,Topology & shape indices,0.6485507246376812
+4,3,perm,Topology & shape indices,0.03647342995169076
+4,4,full,all,0.7575581395348837
+4,4,drop,Charge & electrotopology,0.6936046511627907
+4,4,only,Charge & electrotopology,0.7505813953488374
+4,4,perm,Charge & electrotopology,0.1233720930232558
+4,4,drop,Flexibility & saturation,0.738953488372093
+4,4,only,Flexibility & saturation,0.6796511627906977
+4,4,perm,Flexibility & saturation,-0.006395348837209269
+4,4,drop,Functional-group counts,0.7552325581395349
+4,4,only,Functional-group counts,0.7186046511627907
+4,4,perm,Functional-group counts,0.0006976744186046435
+4,4,drop,Lipophilicity & refractivity,0.7552325581395349
+4,4,only,Lipophilicity & refractivity,0.6889534883720929
+4,4,perm,Lipophilicity & refractivity,0.0012790697674418539
+4,4,drop,Polarity & H-bonding,0.7273255813953489
+4,4,only,Polarity & H-bonding,0.7209302325581395
+4,4,perm,Polarity & H-bonding,0.0245348837209302
+4,4,drop,Rings & aromaticity,0.7726744186046512
+4,4,only,Rings & aromaticity,0.5087209302325582
+4,4,perm,Rings & aromaticity,-2.2204460492503132e-17
+4,4,drop,Size & composition,0.7482558139534883
+4,4,only,Size & composition,0.7244186046511628
+4,4,perm,Size & composition,-0.002325581395348819
+4,4,drop,Stereochemistry,0.7598837209302325
+4,4,only,Stereochemistry,0.6226744186046512
+4,4,perm,Stereochemistry,0.005930232558139514
+4,4,drop,Topology & shape indices,0.7796511627906977
+4,4,only,Topology & shape indices,0.6843023255813954
+4,4,perm,Topology & shape indices,-0.0015116279069767203
+5,0,full,all,0.7317708333333333
+5,0,drop,Charge & electrotopology,0.6453125
+5,0,only,Charge & electrotopology,0.809375
+5,0,perm,Charge & electrotopology,0.11885416666666662
+5,0,drop,Flexibility & saturation,0.6984375
+5,0,only,Flexibility & saturation,0.71875
+5,0,perm,Flexibility & saturation,0.006562499999999893
+5,0,drop,Functional-group counts,0.7234375
+5,0,only,Functional-group counts,0.7874999999999999
+5,0,perm,Functional-group counts,0.0028124999999999956
+5,0,drop,Lipophilicity & refractivity,0.7385416666666667
+5,0,only,Lipophilicity & refractivity,0.721875
+5,0,perm,Lipophilicity & refractivity,-0.01364583333333338
+5,0,drop,Polarity & H-bonding,0.7203125
+5,0,only,Polarity & H-bonding,0.66875
+5,0,perm,Polarity & H-bonding,0.009687499999999937
+5,0,drop,Rings & aromaticity,0.7119791666666666
+5,0,only,Rings & aromaticity,0.5583333333333333
+5,0,perm,Rings & aromaticity,-0.0006250000000000311
+5,0,drop,Size & composition,0.7151041666666667
+5,0,only,Size & composition,0.6151041666666667
+5,0,perm,Size & composition,-0.011145833333333388
+5,0,drop,Stereochemistry,0.7322916666666667
+5,0,only,Stereochemistry,0.7749999999999999
+5,0,perm,Stereochemistry,0.005937499999999929
+5,0,drop,Topology & shape indices,0.7453125
+5,0,only,Topology & shape indices,0.6395833333333334
+5,0,perm,Topology & shape indices,-0.01281250000000005
+5,1,full,all,0.8045634920634921
+5,1,drop,Charge & electrotopology,0.8045634920634921
+5,1,only,Charge & electrotopology,0.7579365079365079
+5,1,perm,Charge & electrotopology,0.10595238095238098
+5,1,drop,Flexibility & saturation,0.7757936507936508
+5,1,only,Flexibility & saturation,0.6884920634920635
+5,1,perm,Flexibility & saturation,0.010317460317460326
+5,1,drop,Functional-group counts,0.7777777777777778
+5,1,only,Functional-group counts,0.7172619047619047
+5,1,perm,Functional-group counts,0.0011904761904762084
+5,1,drop,Lipophilicity & refractivity,0.7797619047619048
+5,1,only,Lipophilicity & refractivity,0.7227182539682541
+5,1,perm,Lipophilicity & refractivity,0.025000000000000022
+5,1,drop,Polarity & H-bonding,0.7807539682539683
+5,1,only,Polarity & H-bonding,0.6130952380952381
+5,1,perm,Polarity & H-bonding,0.030952380952380953
+5,1,drop,Rings & aromaticity,0.8015873015873016
+5,1,only,Rings & aromaticity,0.5838293650793651
+5,1,perm,Rings & aromaticity,0.006547619047619047
+5,1,drop,Size & composition,0.7837301587301587
+5,1,only,Size & composition,0.6488095238095237
+5,1,perm,Size & composition,-0.001984126984126933
+5,1,drop,Stereochemistry,0.7718253968253969
+5,1,only,Stereochemistry,0.6741071428571428
+5,1,perm,Stereochemistry,0.010714285714285721
+5,1,drop,Topology & shape indices,0.759920634920635
+5,1,only,Topology & shape indices,0.7162698412698413
+5,1,perm,Topology & shape indices,0.09900793650793652
+5,2,full,all,0.7083775185577943
+5,2,drop,Charge & electrotopology,0.6829268292682927
+5,2,only,Charge & electrotopology,0.7667020148462355
+5,2,perm,Charge & electrotopology,0.15949098621421
+5,2,drop,Flexibility & saturation,0.7306468716861081
+5,2,only,Flexibility & saturation,0.6871686108165429
+5,2,perm,Flexibility & saturation,0.00360551431601277
+5,2,drop,Functional-group counts,0.7295864262990456
+5,2,only,Functional-group counts,0.7449628844114528
+5,2,perm,Functional-group counts,-0.016330858960763472
+5,2,drop,Lipophilicity & refractivity,0.7295864262990456
+5,2,only,Lipophilicity & refractivity,0.7327677624602332
+5,2,perm,Lipophilicity & refractivity,0.0014846235418876086
+5,2,drop,Polarity & H-bonding,0.7253446447507954
+5,2,only,Polarity & H-bonding,0.7036055143160127
+5,2,perm,Polarity & H-bonding,0.010816542948038244
+5,2,drop,Rings & aromaticity,0.7253446447507954
+5,2,only,Rings & aromaticity,0.6749734888653236
+5,2,perm,Rings & aromaticity,-0.00042417815482498344
+5,2,drop,Size & composition,0.7486744432661718
+5,2,only,Size & composition,0.4830328738069989
+5,2,perm,Size & composition,-0.0012725344644751058
+5,2,drop,Stereochemistry,0.7306468716861081
+5,2,only,Stereochemistry,0.7009544008483561
+5,2,perm,Stereochemistry,0.0023329798515376865
+5,2,drop,Topology & shape indices,0.7529162248144221
+5,2,only,Topology & shape indices,0.6532343584305408
+5,2,perm,Topology & shape indices,-0.02417815482502652
+5,3,full,all,0.751207729468599
+5,3,drop,Charge & electrotopology,0.7560386473429951
+5,3,only,Charge & electrotopology,0.7294685990338164
+5,3,perm,Charge & electrotopology,0.060386473429951695
+5,3,drop,Flexibility & saturation,0.7185990338164251
+5,3,only,Flexibility & saturation,0.7294685990338164
+5,3,perm,Flexibility & saturation,0.026086956521739157
+5,3,drop,Functional-group counts,0.7294685990338164
+5,3,only,Functional-group counts,0.7910628019323671
+5,3,perm,Functional-group counts,0.015458937198067657
+5,3,drop,Lipophilicity & refractivity,0.7367149758454106
+5,3,only,Lipophilicity & refractivity,0.6871980676328502
+5,3,perm,Lipophilicity & refractivity,-0.018115942028985477
+5,3,drop,Polarity & H-bonding,0.7161835748792271
+5,3,only,Polarity & H-bonding,0.6256038647342995
+5,3,perm,Polarity & H-bonding,0.021980676328502403
+5,3,drop,Rings & aromaticity,0.7439613526570048
+5,3,only,Rings & aromaticity,0.6968599033816425
+5,3,perm,Rings & aromaticity,-0.0009661835748792536
+5,3,drop,Size & composition,0.7475845410628019
+5,3,only,Size & composition,0.6714975845410628
+5,3,perm,Size & composition,0.0024154589371980562
+5,3,drop,Stereochemistry,0.7657004830917875
+5,3,only,Stereochemistry,0.7355072463768116
+5,3,perm,Stereochemistry,0.014492753623188448
+5,3,drop,Topology & shape indices,0.7548309178743962
+5,3,only,Topology & shape indices,0.7318840579710145
+5,3,perm,Topology & shape indices,0.047584541062801966
+5,4,full,all,0.7331578947368421
+5,4,drop,Charge & electrotopology,0.7342105263157895
+5,4,only,Charge & electrotopology,0.7405263157894737
+5,4,perm,Charge & electrotopology,0.032947368421052683
+5,4,drop,Flexibility & saturation,0.7289473684210526
+5,4,only,Flexibility & saturation,0.7189473684210527
+5,4,perm,Flexibility & saturation,-0.001789473684210474
+5,4,drop,Functional-group counts,0.7615789473684211
+5,4,only,Functional-group counts,0.7573684210526317
+5,4,perm,Functional-group counts,-0.006210526315789444
+5,4,drop,Lipophilicity & refractivity,0.7573684210526316
+5,4,only,Lipophilicity & refractivity,0.6805263157894736
+5,4,perm,Lipophilicity & refractivity,0.012526315789473674
+5,4,drop,Polarity & H-bonding,0.7436842105263158
+5,4,only,Polarity & H-bonding,0.7552631578947367
+5,4,perm,Polarity & H-bonding,0.019473684210526355
+5,4,drop,Rings & aromaticity,0.761578947368421
+5,4,only,Rings & aromaticity,0.4826315789473684
+5,4,perm,Rings & aromaticity,0.0009473684210526745
+5,4,drop,Size & composition,0.7426315789473684
+5,4,only,Size & composition,0.7010526315789473
+5,4,perm,Size & composition,-0.0017894736842104964
+5,4,drop,Stereochemistry,0.7436842105263157
+5,4,only,Stereochemistry,0.643157894736842
+5,4,perm,Stereochemistry,-0.0025263157894736877
+5,4,drop,Topology & shape indices,0.7457894736842106
+5,4,only,Topology & shape indices,0.6963157894736842
+5,4,perm,Topology & shape indices,-0.0036842105263157785
+6,0,full,all,0.7677083333333333
+6,0,drop,Charge & electrotopology,0.7177083333333333
+6,0,only,Charge & electrotopology,0.8072916666666667
+6,0,perm,Charge & electrotopology,0.17666666666666667
+6,0,drop,Flexibility & saturation,0.7807291666666666
+6,0,only,Flexibility & saturation,0.7385416666666667
+6,0,perm,Flexibility & saturation,0.00843750000000001
+6,0,drop,Functional-group counts,0.7557291666666666
+6,0,only,Functional-group counts,0.8328125
+6,0,perm,Functional-group counts,0.011874999999999969
+6,0,drop,Lipophilicity & refractivity,0.7567708333333334
+6,0,only,Lipophilicity & refractivity,0.7234375
+6,0,perm,Lipophilicity & refractivity,-0.007291666666666585
+6,0,drop,Polarity & H-bonding,0.7447916666666666
+6,0,only,Polarity & H-bonding,0.5401041666666666
+6,0,perm,Polarity & H-bonding,-0.01822916666666674
+6,0,drop,Rings & aromaticity,0.7385416666666667
+6,0,only,Rings & aromaticity,0.6223958333333334
+6,0,perm,Rings & aromaticity,0.0008333333333333304
+6,0,drop,Size & composition,0.7640625
+6,0,only,Size & composition,0.6619791666666667
+6,0,perm,Size & composition,-0.002083333333333326
+6,0,drop,Stereochemistry,0.7458333333333332
+6,0,only,Stereochemistry,0.7703125
+6,0,perm,Stereochemistry,0.009583333333333255
+6,0,drop,Topology & shape indices,0.7963541666666667
+6,0,only,Topology & shape indices,0.7229166666666667
+6,0,perm,Topology & shape indices,-0.003541666666666621
+6,1,full,all,0.7694581280788177
+6,1,drop,Charge & electrotopology,0.7536945812807883
+6,1,only,Charge & electrotopology,0.7507389162561576
+6,1,perm,Charge & electrotopology,0.062463054187192134
+6,1,drop,Flexibility & saturation,0.7862068965517242
+6,1,only,Flexibility & saturation,0.7073891625615764
+6,1,perm,Flexibility & saturation,-0.005714285714285716
+6,1,drop,Functional-group counts,0.7763546798029557
+6,1,only,Functional-group counts,0.7438423645320197
+6,1,perm,Functional-group counts,0.0015763546798029493
+6,1,drop,Lipophilicity & refractivity,0.7793103448275862
+6,1,only,Lipophilicity & refractivity,0.6940886699507389
+6,1,perm,Lipophilicity & refractivity,0.013793103448275845
+6,1,drop,Polarity & H-bonding,0.7733990147783252
+6,1,only,Polarity & H-bonding,0.7167487684729064
+6,1,perm,Polarity & H-bonding,0.013596059113300507
+6,1,drop,Rings & aromaticity,0.7773399014778325
+6,1,only,Rings & aromaticity,0.6408866995073892
+6,1,perm,Rings & aromaticity,0.001182266009852273
+6,1,drop,Size & composition,0.7655172413793104
+6,1,only,Size & composition,0.6817733990147783
+6,1,perm,Size & composition,0.002364532019704413
+6,1,drop,Stereochemistry,0.7635467980295567
+6,1,only,Stereochemistry,0.7088669950738917
+6,1,perm,Stereochemistry,0.004926108374384275
+6,1,drop,Topology & shape indices,0.7458128078817734
+6,1,only,Topology & shape indices,0.7467980295566502
+6,1,perm,Topology & shape indices,-0.004532019704433487
+6,2,full,all,0.7257257257257257
+6,2,drop,Charge & electrotopology,0.6946946946946947
+6,2,only,Charge & electrotopology,0.7527527527527528
+6,2,perm,Charge & electrotopology,0.1409409409409409
+6,2,drop,Flexibility & saturation,0.7387387387387386
+6,2,only,Flexibility & saturation,0.6141141141141141
+6,2,perm,Flexibility & saturation,0.009209209209209156
+6,2,drop,Functional-group counts,0.7517517517517517
+6,2,only,Functional-group counts,0.7212212212212212
+6,2,perm,Functional-group counts,-2.2204460492503132e-17
+6,2,drop,Lipophilicity & refractivity,0.7257257257257257
+6,2,only,Lipophilicity & refractivity,0.6751751751751752
+6,2,perm,Lipophilicity & refractivity,0.0070070070070069376
+6,2,drop,Polarity & H-bonding,0.7227227227227228
+6,2,only,Polarity & H-bonding,0.6971971971971973
+6,2,perm,Polarity & H-bonding,0.021421421421421383
+6,2,drop,Rings & aromaticity,0.7397397397397397
+6,2,only,Rings & aromaticity,0.6511511511511511
+6,2,perm,Rings & aromaticity,0.00040040040040043576
+6,2,drop,Size & composition,0.7277277277277276
+6,2,only,Size & composition,0.49299299299299293
+6,2,perm,Size & composition,-0.015415415415415423
+6,2,drop,Stereochemistry,0.7257257257257257
+6,2,only,Stereochemistry,0.7422422422422422
+6,2,perm,Stereochemistry,0.01281281281281279
+6,2,drop,Topology & shape indices,0.7272272272272272
+6,2,only,Topology & shape indices,0.7237237237237237
+6,2,perm,Topology & shape indices,0.03163163163163163
+6,3,full,all,0.663344407530454
+6,3,drop,Charge & electrotopology,0.7131782945736433
+6,3,only,Charge & electrotopology,0.6722037652270211
+6,3,perm,Charge & electrotopology,0.027021040974529287
+6,3,drop,Flexibility & saturation,0.6832779623477298
+6,3,only,Flexibility & saturation,0.7109634551495017
+6,3,perm,Flexibility & saturation,0.01306755260243626
+6,3,drop,Functional-group counts,0.6655592469545959
+6,3,only,Functional-group counts,0.7292358803986712
+6,3,perm,Functional-group counts,-0.011295681063123019
+6,3,drop,Lipophilicity & refractivity,0.6744186046511628
+6,3,only,Lipophilicity & refractivity,0.6445182724252492
+6,3,perm,Lipophilicity & refractivity,-0.013289036544850563
+6,3,drop,Polarity & H-bonding,0.6744186046511628
+6,3,only,Polarity & H-bonding,0.739202657807309
+6,3,perm,Polarity & H-bonding,0.017275747508305607
+6,3,drop,Rings & aromaticity,0.6777408637873754
+6,3,only,Rings & aromaticity,0.5647840531561462
+6,3,perm,Rings & aromaticity,-0.00022148394241423565
+6,3,drop,Size & composition,0.6755260243632336
+6,3,only,Size & composition,0.6843853820598007
+6,3,perm,Size & composition,0.007530454042081858
+6,3,drop,Stereochemistry,0.6566998892580288
+6,3,only,Stereochemistry,0.6666666666666667
+6,3,perm,Stereochemistry,-0.0015503875968993163
+6,3,drop,Topology & shape indices,0.6400885935769657
+6,3,only,Topology & shape indices,0.7220376522702104
+6,3,perm,Topology & shape indices,0.003986710963455109
+6,4,full,all,0.7309782608695651
+6,4,drop,Charge & electrotopology,0.7429347826086957
+6,4,only,Charge & electrotopology,0.7603260869565217
+6,4,perm,Charge & electrotopology,0.029673913043478127
+6,4,drop,Flexibility & saturation,0.7646739130434783
+6,4,only,Flexibility & saturation,0.7652173913043477
+6,4,perm,Flexibility & saturation,-0.005108695652174066
+6,4,drop,Functional-group counts,0.7038043478260869
+6,4,only,Functional-group counts,0.7603260869565218
+6,4,perm,Functional-group counts,0.002282608695652044
+6,4,drop,Lipophilicity & refractivity,0.7494565217391305
+6,4,only,Lipophilicity & refractivity,0.7038043478260869
+6,4,perm,Lipophilicity & refractivity,-0.007717391304347942
+6,4,drop,Polarity & H-bonding,0.7288043478260869
+6,4,only,Polarity & H-bonding,0.7168478260869564
+6,4,perm,Polarity & H-bonding,0.008260869565217255
+6,4,drop,Rings & aromaticity,0.7461956521739131
+6,4,only,Rings & aromaticity,0.5097826086956522
+6,4,perm,Rings & aromaticity,0.0014130434782607892
+6,4,drop,Size & composition,0.721195652173913
+6,4,only,Size & composition,0.7298913043478261
+6,4,perm,Size & composition,0.004021739130434643
+6,4,drop,Stereochemistry,0.7429347826086956
+6,4,only,Stereochemistry,0.6244565217391304
+6,4,perm,Stereochemistry,-0.0003260869565218538
+6,4,drop,Topology & shape indices,0.738586956521739
+6,4,only,Topology & shape indices,0.7222826086956522
+6,4,perm,Topology & shape indices,0.0018478260869563723
+7,0,full,all,0.7017017017017018
+7,0,drop,Charge & electrotopology,0.6646646646646648
+7,0,only,Charge & electrotopology,0.7877877877877878
+7,0,perm,Charge & electrotopology,0.17017017017017017
+7,0,drop,Flexibility & saturation,0.6976976976976976
+7,0,only,Flexibility & saturation,0.7462462462462462
+7,0,perm,Flexibility & saturation,0.002002002002002046
+7,0,drop,Functional-group counts,0.7187187187187187
+7,0,only,Functional-group counts,0.8043043043043044
+7,0,perm,Functional-group counts,-0.0014014014014013475
+7,0,drop,Lipophilicity & refractivity,0.7157157157157157
+7,0,only,Lipophilicity & refractivity,0.6811811811811812
+7,0,perm,Lipophilicity & refractivity,-0.0042042042042041315
+7,0,drop,Polarity & H-bonding,0.7067067067067068
+7,0,only,Polarity & H-bonding,0.6686686686686687
+7,0,perm,Polarity & H-bonding,0.004604604604604656
+7,0,drop,Rings & aromaticity,0.6956956956956957
+7,0,only,Rings & aromaticity,0.571071071071071
+7,0,perm,Rings & aromaticity,-0.0007007007007006516
+7,0,drop,Size & composition,0.6796796796796797
+7,0,only,Size & composition,0.5985985985985987
+7,0,perm,Size & composition,-0.003603603603603589
+7,0,drop,Stereochemistry,0.7457457457457457
+7,0,only,Stereochemistry,0.8398398398398399
+7,0,perm,Stereochemistry,0.009709709709709701
+7,0,drop,Topology & shape indices,0.7127127127127127
+7,0,only,Topology & shape indices,0.6436436436436437
+7,0,perm,Topology & shape indices,-0.07407407407407404
+7,1,full,all,0.6955665024630541
+7,1,drop,Charge & electrotopology,0.6945812807881774
+7,1,only,Charge & electrotopology,0.703448275862069
+7,1,perm,Charge & electrotopology,0.045517241379310194
+7,1,drop,Flexibility & saturation,0.6807881773399015
+7,1,only,Flexibility & saturation,0.680295566502463
+7,1,perm,Flexibility & saturation,0.012413793103448168
+7,1,drop,Functional-group counts,0.6916256157635468
+7,1,only,Functional-group counts,0.6113300492610837
+7,1,perm,Functional-group counts,-0.005123152709359724
+7,1,drop,Lipophilicity & refractivity,0.723152709359606
+7,1,only,Lipophilicity & refractivity,0.687192118226601
+7,1,perm,Lipophilicity & refractivity,0.005714285714285605
+7,1,drop,Polarity & H-bonding,0.7024630541871921
+7,1,only,Polarity & H-bonding,0.5931034482758621
+7,1,perm,Polarity & H-bonding,0.004334975369458016
+7,1,drop,Rings & aromaticity,0.7014778325123152
+7,1,only,Rings & aromaticity,0.7379310344827585
+7,1,perm,Rings & aromaticity,0.0
+7,1,drop,Size & composition,0.6955665024630542
+7,1,only,Size & composition,0.6748768472906405
+7,1,perm,Size & composition,0.0015763546798028161
+7,1,drop,Stereochemistry,0.6827586206896551
+7,1,only,Stereochemistry,0.6472906403940887
+7,1,perm,Stereochemistry,0.00709359605911315
+7,1,drop,Topology & shape indices,0.7044334975369458
+7,1,only,Topology & shape indices,0.7270935960591133
+7,1,perm,Topology & shape indices,0.0033497536945811257
+7,2,full,all,0.798582995951417
+7,2,drop,Charge & electrotopology,0.7864372469635629
+7,2,only,Charge & electrotopology,0.7803643724696356
+7,2,perm,Charge & electrotopology,0.06477732793522264
+7,2,drop,Flexibility & saturation,0.8066801619433198
+7,2,only,Flexibility & saturation,0.7150809716599189
+7,2,perm,Flexibility & saturation,0.00445344129554659
+7,2,drop,Functional-group counts,0.8107287449392713
+7,2,only,Functional-group counts,0.7459514170040487
+7,2,perm,Functional-group counts,-0.00668016194331984
+7,2,drop,Lipophilicity & refractivity,0.8026315789473685
+7,2,only,Lipophilicity & refractivity,0.7515182186234819
+7,2,perm,Lipophilicity & refractivity,0.0052631578947368585
+7,2,drop,Polarity & H-bonding,0.8006072874493928
+7,2,only,Polarity & H-bonding,0.7545546558704453
+7,2,perm,Polarity & H-bonding,0.015587044534412998
+7,2,drop,Rings & aromaticity,0.8036437246963564
+7,2,only,Rings & aromaticity,0.6923076923076922
+7,2,perm,Rings & aromaticity,-0.0014170040485830039
+7,2,drop,Size & composition,0.8137651821862348
+7,2,only,Size & composition,0.645242914979757
+7,2,perm,Size & composition,-0.010526315789473672
+7,2,drop,Stereochemistry,0.7945344129554657
+7,2,only,Stereochemistry,0.7236842105263157
+7,2,perm,Stereochemistry,0.00668016194331984
+7,2,drop,Topology & shape indices,0.7864372469635628
+7,2,only,Topology & shape indices,0.7904858299595142
+7,2,perm,Topology & shape indices,0.044736842105263144
+7,3,full,all,0.7497231450719822
+7,3,drop,Charge & electrotopology,0.760797342192691
+7,3,only,Charge & electrotopology,0.769656699889258
+7,3,perm,Charge & electrotopology,0.02369878183831666
+7,3,drop,Flexibility & saturation,0.7530454042081949
+7,3,only,Flexibility & saturation,0.6827242524916943
+7,3,perm,Flexibility & saturation,0.006866002214839373
+7,3,drop,Functional-group counts,0.7530454042081949
+7,3,only,Functional-group counts,0.7386489479512734
+7,3,perm,Functional-group counts,-0.009966777408637916
+7,3,drop,Lipophilicity & refractivity,0.7297895902547065
+7,3,only,Lipophilicity & refractivity,0.7153931339977851
+7,3,perm,Lipophilicity & refractivity,-0.01705426356589155
+7,3,drop,Polarity & H-bonding,0.7452934662236987
+7,3,only,Polarity & H-bonding,0.6971207087486158
+7,3,perm,Polarity & H-bonding,0.0022148394241417123
+7,3,drop,Rings & aromaticity,0.7740863787375415
+7,3,only,Rings & aromaticity,0.5575858250276855
+7,3,perm,Rings & aromaticity,0.0006644518272424183
+7,3,drop,Size & composition,0.7563676633444075
+7,3,only,Size & composition,0.7358803986710964
+7,3,perm,Size & composition,-0.0015503875968992942
+7,3,drop,Stereochemistry,0.7763012181616833
+7,3,only,Stereochemistry,0.699889258028793
+7,3,perm,Stereochemistry,0.006201550387596844
+7,3,drop,Topology & shape indices,0.7652270210409745
+7,3,only,Topology & shape indices,0.6843853820598007
+7,3,perm,Topology & shape indices,0.01661129568106303
+7,4,full,all,0.6959876543209875
+7,4,drop,Charge & electrotopology,0.7073045267489713
+7,4,only,Charge & electrotopology,0.7155349794238682
+7,4,perm,Charge & electrotopology,0.005658436213991647
+7,4,drop,Flexibility & saturation,0.6959876543209876
+7,4,only,Flexibility & saturation,0.7479423868312757
+7,4,perm,Flexibility & saturation,0.0060699588477365115
+7,4,drop,Functional-group counts,0.7042181069958847
+7,4,only,Functional-group counts,0.7664609053497942
+7,4,perm,Functional-group counts,-0.0031893004115226774
+7,4,drop,Lipophilicity & refractivity,0.706275720164609
+7,4,only,Lipophilicity & refractivity,0.6712962962962963
+7,4,perm,Lipophilicity & refractivity,-0.006481481481481621
+7,4,drop,Polarity & H-bonding,0.7031893004115226
+7,4,only,Polarity & H-bonding,0.7623456790123456
+7,4,perm,Polarity & H-bonding,0.021707818930041055
+7,4,drop,Rings & aromaticity,0.698045267489712
+7,4,only,Rings & aromaticity,0.44084362139917693
+7,4,perm,Rings & aromaticity,-0.001954732510288082
+7,4,drop,Size & composition,0.7011316872427984
+7,4,only,Size & composition,0.7438271604938271
+7,4,perm,Size & composition,-0.01039094650205774
+7,4,drop,Stereochemistry,0.7237654320987654
+7,4,only,Stereochemistry,0.6594650205761317
+7,4,perm,Stereochemistry,-0.0018518518518519489
+7,4,drop,Topology & shape indices,0.7186213991769548
+7,4,only,Topology & shape indices,0.7042181069958847
+7,4,perm,Topology & shape indices,-0.014917695473251169
+8,0,full,all,0.7538461538461538
+8,0,drop,Charge & electrotopology,0.7153846153846153
+8,0,only,Charge & electrotopology,0.7764102564102564
+8,0,perm,Charge & electrotopology,0.17087179487179482
+8,0,drop,Flexibility & saturation,0.7405128205128205
+8,0,only,Flexibility & saturation,0.7112820512820512
+8,0,perm,Flexibility & saturation,0.005538461538461581
+8,0,drop,Functional-group counts,0.7661538461538462
+8,0,only,Functional-group counts,0.8312820512820512
+8,0,perm,Functional-group counts,0.009538461538461496
+8,0,drop,Lipophilicity & refractivity,0.7543589743589743
+8,0,only,Lipophilicity & refractivity,0.7456410256410256
+8,0,perm,Lipophilicity & refractivity,-0.007794871794871839
+8,0,drop,Polarity & H-bonding,0.7584615384615385
+8,0,only,Polarity & H-bonding,0.6923076923076924
+8,0,perm,Polarity & H-bonding,0.007282051282051305
+8,0,drop,Rings & aromaticity,0.756923076923077
+8,0,only,Rings & aromaticity,0.615897435897436
+8,0,perm,Rings & aromaticity,2.2204460492503132e-17
+8,0,drop,Size & composition,0.7533333333333333
+8,0,only,Size & composition,0.5697435897435897
+8,0,perm,Size & composition,-0.008512820512820518
+8,0,drop,Stereochemistry,0.762051282051282
+8,0,only,Stereochemistry,0.7384615384615384
+8,0,perm,Stereochemistry,0.015384615384615396
+8,0,drop,Topology & shape indices,0.7538461538461539
+8,0,only,Topology & shape indices,0.7117948717948718
+8,0,perm,Topology & shape indices,-0.03261538461538462
+8,1,full,all,0.823069403714565
+8,1,drop,Charge & electrotopology,0.7663734115347018
+8,1,only,Charge & electrotopology,0.7976539589442816
+8,1,perm,Charge & electrotopology,0.1452590420332356
+8,1,drop,Flexibility & saturation,0.8494623655913979
+8,1,only,Flexibility & saturation,0.7326490713587488
+8,1,perm,Flexibility & saturation,-0.003519061583577665
+8,1,drop,Functional-group counts,0.8504398826979472
+8,1,only,Functional-group counts,0.6906158357771262
+8,1,perm,Functional-group counts,-0.002346041055718451
+8,1,drop,Lipophilicity & refractivity,0.8132942326490713
+8,1,only,Lipophilicity & refractivity,0.7678396871945259
+8,1,perm,Lipophilicity & refractivity,-0.018572825024437845
+8,1,drop,Polarity & H-bonding,0.8220918866080157
+8,1,only,Polarity & H-bonding,0.6681329423264907
+8,1,perm,Polarity & H-bonding,0.012707722385141817
+8,1,drop,Rings & aromaticity,0.8308895405669598
+8,1,only,Rings & aromaticity,0.7130987292277615
+8,1,perm,Rings & aromaticity,-0.0003910068426197233
+8,1,drop,Size & composition,0.8455522971652004
+8,1,only,Size & composition,0.6847507331378299
+8,1,perm,Size & composition,0.0015640273704790263
+8,1,drop,Stereochemistry,0.8191593352883675
+8,1,only,Stereochemistry,0.6485826001955035
+8,1,perm,Stereochemistry,-0.001173020527859192
+8,1,drop,Topology & shape indices,0.8484848484848485
+8,1,only,Topology & shape indices,0.7302052785923753
+8,1,perm,Topology & shape indices,0.04692082111436955
+8,2,full,all,0.7592788971367974
+8,2,drop,Charge & electrotopology,0.7444326617179214
+8,2,only,Charge & electrotopology,0.752916224814422
+8,2,perm,Charge & electrotopology,0.07401908801696708
+8,2,drop,Flexibility & saturation,0.7550371155885472
+8,2,only,Flexibility & saturation,0.6728525980911982
+8,2,perm,Flexibility & saturation,0.009756097560975596
+8,2,drop,Functional-group counts,0.7635206786850477
+8,2,only,Functional-group counts,0.7073170731707316
+8,2,perm,Functional-group counts,-0.020784729586426298
+8,2,drop,Lipophilicity & refractivity,0.7582184517497348
+8,2,only,Lipophilicity & refractivity,0.7576882290562037
+8,2,perm,Lipophilicity & refractivity,0.011452810180275663
+8,2,drop,Polarity & H-bonding,0.7465535524920466
+8,2,only,Polarity & H-bonding,0.6829268292682927
+8,2,perm,Polarity & H-bonding,0.016755037115588522
+8,2,drop,Rings & aromaticity,0.7529162248144221
+8,2,only,Rings & aromaticity,0.6463414634146342
+8,2,perm,Rings & aromaticity,0.0012725344644750392
+8,2,drop,Size & composition,0.7518557794273595
+8,2,only,Size & composition,0.5790031813361611
+8,2,perm,Size & composition,0.007423117709437932
+8,2,drop,Stereochemistry,0.7476139978791093
+8,2,only,Stereochemistry,0.7576882290562036
+8,2,perm,Stereochemistry,0.011240721102863139
+8,2,drop,Topology & shape indices,0.7242841993637328
+8,2,only,Topology & shape indices,0.7613997879109224
+8,2,perm,Topology & shape indices,0.07338282078472953
+8,3,full,all,0.7740863787375415
+8,3,drop,Charge & electrotopology,0.753045404208195
+8,3,only,Charge & electrotopology,0.7873754152823921
+8,3,perm,Charge & electrotopology,0.0527131782945736
+8,3,drop,Flexibility & saturation,0.778516057585825
+8,3,only,Flexibility & saturation,0.730343300110742
+8,3,perm,Flexibility & saturation,0.006644518272425182
+8,3,drop,Functional-group counts,0.7862679955703212
+8,3,only,Functional-group counts,0.7807308970099667
+8,3,perm,Functional-group counts,0.0028792912513842415
+8,3,drop,Lipophilicity & refractivity,0.7895902547065339
+8,3,only,Lipophilicity & refractivity,0.7751937984496123
+8,3,perm,Lipophilicity & refractivity,-0.0017718715393134632
+8,3,drop,Polarity & H-bonding,0.7906976744186046
+8,3,only,Polarity & H-bonding,0.7286821705426355
+8,3,perm,Polarity & H-bonding,0.011295681063122908
+8,3,drop,Rings & aromaticity,0.7774086378737542
+8,3,only,Rings & aromaticity,0.6782945736434108
+8,3,perm,Rings & aromaticity,0.001993355481727521
+8,3,drop,Size & composition,0.770764119601329
+8,3,only,Size & composition,0.7070874861572537
+8,3,perm,Size & composition,-0.00044296788482842684
+8,3,drop,Stereochemistry,0.7707641196013288
+8,3,only,Stereochemistry,0.7364341085271318
+8,3,perm,Stereochemistry,0.0048726467331118295
+8,3,drop,Topology & shape indices,0.7940199335548173
+8,3,only,Topology & shape indices,0.7009966777408637
+8,3,perm,Topology & shape indices,0.015060908084163849
+8,4,full,all,0.6886694386694387
+8,4,drop,Charge & electrotopology,0.6793139293139293
+8,4,only,Charge & electrotopology,0.7177754677754677
+8,4,perm,Charge & electrotopology,0.06621621621621629
+8,4,drop,Flexibility & saturation,0.6813929313929314
+8,4,only,Flexibility & saturation,0.7016632016632016
+8,4,perm,Flexibility & saturation,0.014449064449064509
+8,4,drop,Functional-group counts,0.673076923076923
+8,4,only,Functional-group counts,0.75
+8,4,perm,Functional-group counts,0.009251559251559294
+8,4,drop,Lipophilicity & refractivity,0.7156964656964657
+8,4,only,Lipophilicity & refractivity,0.6273388773388773
+8,4,perm,Lipophilicity & refractivity,-0.013929313929313824
+8,4,drop,Polarity & H-bonding,0.7042619542619543
+8,4,only,Polarity & H-bonding,0.7858627858627859
+8,4,perm,Polarity & H-bonding,0.02297297297297305
+8,4,drop,Rings & aromaticity,0.7063409563409563
+8,4,only,Rings & aromaticity,0.4662162162162163
+8,4,perm,Rings & aromaticity,-0.0007276507276507083
+8,4,drop,Size & composition,0.6761954261954262
+8,4,only,Size & composition,0.7001039501039501
+8,4,perm,Size & composition,0.0030145530145530676
+8,4,drop,Stereochemistry,0.6917879417879418
+8,4,only,Stereochemistry,0.7032224532224532
+8,4,perm,Stereochemistry,0.0057172557172558095
+8,4,drop,Topology & shape indices,0.7146569646569647
+8,4,only,Topology & shape indices,0.6803534303534303
+8,4,perm,Topology & shape indices,-0.0021829521829520803
+9,0,full,all,0.7239583333333334
+9,0,drop,Charge & electrotopology,0.7109375
+9,0,only,Charge & electrotopology,0.759375
+9,0,perm,Charge & electrotopology,0.09916666666666674
+9,0,drop,Flexibility & saturation,0.7192708333333333
+9,0,only,Flexibility & saturation,0.6953125
+9,0,perm,Flexibility & saturation,-0.01156249999999992
+9,0,drop,Functional-group counts,0.7307291666666667
+9,0,only,Functional-group counts,0.8088541666666667
+9,0,perm,Functional-group counts,0.009583333333333388
+9,0,drop,Lipophilicity & refractivity,0.7218749999999999
+9,0,only,Lipophilicity & refractivity,0.7760416666666667
+9,0,perm,Lipophilicity & refractivity,0.015000000000000036
+9,0,drop,Polarity & H-bonding,0.7192708333333333
+9,0,only,Polarity & H-bonding,0.6552083333333334
+9,0,perm,Polarity & H-bonding,-0.0064583333333332995
+9,0,drop,Rings & aromaticity,0.7244791666666666
+9,0,only,Rings & aromaticity,0.5864583333333334
+9,0,perm,Rings & aromaticity,0.0
+9,0,drop,Size & composition,0.7411458333333334
+9,0,only,Size & composition,0.6317708333333334
+9,0,perm,Size & composition,-0.00906249999999995
+9,0,drop,Stereochemistry,0.7354166666666666
+9,0,only,Stereochemistry,0.709375
+9,0,perm,Stereochemistry,0.003958333333333397
+9,0,drop,Topology & shape indices,0.73125
+9,0,only,Topology & shape indices,0.6520833333333333
+9,0,perm,Topology & shape indices,-0.013333333333333308
+9,1,full,all,0.8294117647058824
+9,1,drop,Charge & electrotopology,0.8127450980392158
+9,1,only,Charge & electrotopology,0.8186274509803921
+9,1,perm,Charge & electrotopology,0.051568627450980474
+9,1,drop,Flexibility & saturation,0.8362745098039216
+9,1,only,Flexibility & saturation,0.6563725490196078
+9,1,perm,Flexibility & saturation,-0.00941176470588232
+9,1,drop,Functional-group counts,0.8245098039215686
+9,1,only,Functional-group counts,0.8044117647058824
+9,1,perm,Functional-group counts,0.00019607843137257053
+9,1,drop,Lipophilicity & refractivity,0.830392156862745
+9,1,only,Lipophilicity & refractivity,0.8196078431372549
+9,1,perm,Lipophilicity & refractivity,0.02607843137254908
+9,1,drop,Polarity & H-bonding,0.8480392156862746
+9,1,only,Polarity & H-bonding,0.7553921568627452
+9,1,perm,Polarity & H-bonding,0.019607843137254923
+9,1,drop,Rings & aromaticity,0.8362745098039216
+9,1,only,Rings & aromaticity,0.7166666666666666
+9,1,perm,Rings & aromaticity,-0.0001960784313725261
+9,1,drop,Size & composition,0.842156862745098
+9,1,only,Size & composition,0.6897058823529412
+9,1,perm,Size & composition,-0.004313725490196018
+9,1,drop,Stereochemistry,0.823529411764706
+9,1,only,Stereochemistry,0.7642156862745098
+9,1,perm,Stereochemistry,0.005294117647058849
+9,1,drop,Topology & shape indices,0.8264705882352941
+9,1,only,Topology & shape indices,0.8303921568627451
+9,1,perm,Topology & shape indices,0.07490196078431377
+9,2,full,all,0.7162561576354679
+9,2,drop,Charge & electrotopology,0.6788177339901478
+9,2,only,Charge & electrotopology,0.6995073891625615
+9,2,perm,Charge & electrotopology,0.06679802955665018
+9,2,drop,Flexibility & saturation,0.7172413793103448
+9,2,only,Flexibility & saturation,0.6866995073891626
+9,2,perm,Flexibility & saturation,0.003546798029556575
+9,2,drop,Functional-group counts,0.69064039408867
+9,2,only,Functional-group counts,0.716256157635468
+9,2,perm,Functional-group counts,0.004334975369458038
+9,2,drop,Lipophilicity & refractivity,0.7369458128078817
+9,2,only,Lipophilicity & refractivity,0.5950738916256157
+9,2,perm,Lipophilicity & refractivity,-0.034876847290640466
+9,2,drop,Polarity & H-bonding,0.7064039408866996
+9,2,only,Polarity & H-bonding,0.7064039408866994
+9,2,perm,Polarity & H-bonding,0.003940886699507295
+9,2,drop,Rings & aromaticity,0.7044334975369458
+9,2,only,Rings & aromaticity,0.6472906403940887
+9,2,perm,Rings & aromaticity,0.0005911330049260366
+9,2,drop,Size & composition,0.7261083743842365
+9,2,only,Size & composition,0.626600985221675
+9,2,perm,Size & composition,0.0021674876847290305
+9,2,drop,Stereochemistry,0.7192118226600985
+9,2,only,Stereochemistry,0.6532019704433497
+9,2,perm,Stereochemistry,0.014581280788177286
+9,2,drop,Topology & shape indices,0.7310344827586207
+9,2,only,Topology & shape indices,0.6315270935960591
+9,2,perm,Topology & shape indices,0.025024630541871783
+9,3,full,all,0.6670454545454545
+9,3,drop,Charge & electrotopology,0.6818181818181818
+9,3,only,Charge & electrotopology,0.6829545454545455
+9,3,perm,Charge & electrotopology,0.007727272727272694
+9,3,drop,Flexibility & saturation,0.6568181818181819
+9,3,only,Flexibility & saturation,0.7232954545454545
+9,3,perm,Flexibility & saturation,0.017045454545454496
+9,3,drop,Functional-group counts,0.675
+9,3,only,Functional-group counts,0.6357954545454546
+9,3,perm,Functional-group counts,-0.004545454545454586
+9,3,drop,Lipophilicity & refractivity,0.6738636363636363
+9,3,only,Lipophilicity & refractivity,0.6232954545454545
+9,3,perm,Lipophilicity & refractivity,0.008409090909090856
+9,3,drop,Polarity & H-bonding,0.6534090909090909
+9,3,only,Polarity & H-bonding,0.7125
+9,3,perm,Polarity & H-bonding,0.003409090909090873
+9,3,drop,Rings & aromaticity,0.6772727272727272
+9,3,only,Rings & aromaticity,0.5380681818181818
+9,3,perm,Rings & aromaticity,-0.0040909090909091225
+9,3,drop,Size & composition,0.6488636363636364
+9,3,only,Size & composition,0.6607954545454545
+9,3,perm,Size & composition,-0.007500000000000018
+9,3,drop,Stereochemistry,0.6636363636363636
+9,3,only,Stereochemistry,0.6704545454545454
+9,3,perm,Stereochemistry,0.000681818181818139
+9,3,drop,Topology & shape indices,0.6613636363636364
+9,3,only,Topology & shape indices,0.6397727272727273
+9,3,perm,Topology & shape indices,0.023863636363636354
+9,4,full,all,0.763755980861244
+9,4,drop,Charge & electrotopology,0.701555023923445
+9,4,only,Charge & electrotopology,0.8235645933014354
+9,4,perm,Charge & electrotopology,0.14342105263157892
+9,4,drop,Flexibility & saturation,0.743421052631579
+9,4,only,Flexibility & saturation,0.624401913875598
+9,4,perm,Flexibility & saturation,-0.017344497607655485
+9,4,drop,Functional-group counts,0.7637559808612441
+9,4,only,Functional-group counts,0.8301435406698564
+9,4,perm,Functional-group counts,-0.0005980861244019753
+9,4,drop,Lipophilicity & refractivity,0.7601674641148325
+9,4,only,Lipophilicity & refractivity,0.6692583732057416
+9,4,perm,Lipophilicity & refractivity,-0.016626794258373257
+9,4,drop,Polarity & H-bonding,0.7314593301435407
+9,4,only,Polarity & H-bonding,0.7589712918660286
+9,4,perm,Polarity & H-bonding,0.031698564593301407
+9,4,drop,Rings & aromaticity,0.729066985645933
+9,4,only,Rings & aromaticity,0.5651913875598086
+9,4,perm,Rings & aromaticity,0.001435406698564523
+9,4,drop,Size & composition,0.7386363636363635
+9,4,only,Size & composition,0.7745215311004784
+9,4,perm,Size & composition,0.0005980861244018864
+9,4,drop,Stereochemistry,0.7482057416267942
+9,4,only,Stereochemistry,0.651913875598086
+9,4,perm,Stereochemistry,0.0035885167464114742
+9,4,drop,Topology & shape indices,0.729066985645933
+9,4,only,Topology & shape indices,0.6860047846889952
+9,4,perm,Topology & shape indices,0.019736842105263098
