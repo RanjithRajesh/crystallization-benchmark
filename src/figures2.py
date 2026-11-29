@@ -27,7 +27,7 @@ def cd_diagram(W,title,fn,lower_better=False):
     plt.savefig(fn); plt.close(); return rk,cd
 # T2 CD
 F=pd.read_csv(f'{R}/T2_all_per_fold.csv')
-main={('LightGBM','rdkit2d+morgan'):'LightGBM',('RF','rdkit2d+morgan'):'RF',('LogReg','rdkit2d+morgan'):'LogReg',('kNN-Tanimoto','morgan_bit'):'kNN-Tanimoto',('SVM-Tanimoto','morgan_bit'):'SVM-Tanimoto',('MLP','rdkit2d+morgan'):'MLP',('TabPFNv2','rdkit2d'):'TabPFN v2',('Chemprop','graph'):'Chemprop (GNN)',('CheMeleon','graph'):'CheMeleon (GNN, pretrained)',('LightGBM','minimol'):'MiniMol + LightGBM',('LightGBM','molformer'):'MolFormer + LightGBM',('LightGBM','rdkit2d+proxy'):'LightGBM + COD proxy'}
+main={('LightGBM','rdkit2d+morgan'):'LightGBM',('RF','rdkit2d+morgan'):'RF',('LogReg','rdkit2d+morgan'):'LogReg',('kNN-Tanimoto','morgan_bit'):'kNN-Tanimoto',('SVM-Tanimoto','morgan_bit'):'SVM-Tanimoto',('MLP','rdkit2d+morgan'):'MLP',('TabPFNv2','rdkit2d'):'TabPFN v2',('Chemprop','graph'):'Chemprop (GNN)',('CheMeleon','graph'):'CheMeleon (GNN, pretrained)',('LightGBM','minimol'):'MiniMol + LightGBM',('LightGBM','molformer'):'MolFormer + LightGBM',('LightGBM','rdkit2d+proxy'):'LightGBM + COD/ZINC prior'}
 F['name']=[main.get((m,f)) for m,f in zip(F.model,F.feat)]; F=F[F.name.notna()&(F.scheme=='scaffold')]
 W2=F.groupby(['split','name']).auc.mean().unstack(); cd_diagram(W2,'T2: molecule crystallization propensity (ROC-AUC ranks)',f'{FIG}/fig5_cd_T2.png')
 # T1 CD (10 seeds if ext present)
@@ -38,7 +38,7 @@ try: raw+=pd.read_pickle(f'{R}/wp3_ext_raw.pkl')
 except Exception: pass
 raw+=pd.read_pickle(f'{B}/pretrained_out/tabpfn_T1.pkl')
 d=pd.DataFrame(raw); d=d[d.split.str.startswith('scaffold')]
-m1={('SolventPrior','mol+onehot'):'Solvent prior (no ML)',('PerSolventRF','mol+onehot'):'Per-solvent RF (Pillong)',('LogReg','mol+solvdesc'):'LogReg',('RF','mol+solvdesc'):'RF',('LightGBM','mol+solvdesc'):'LightGBM',('MLP','mol+solvdesc'):'MLP',('TabPFNv2','mol+solvdesc'):'TabPFN v2'}
+m1={('SolventPrior','mol+onehot'):'Solvent prior (no ML)',('PerSolventRF','mol+onehot'):'Per-solvent RF',('LogReg','mol+solvdesc'):'LogReg',('RF','mol+solvdesc'):'RF',('LightGBM','mol+solvdesc'):'LightGBM',('MLP','mol+solvdesc'):'MLP',('TabPFNv2','mol+solvdesc'):'TabPFN v2'}
 d['name']=[m1.get((m,f)) for m,f in zip(d.model,d.feat)]; d=d[d.name.notna()]
 d['auc']=[roc_auc_score(yt[i],np.array(p)) for i,p in zip(d.idx,d.p)]
 W1a=d.groupby(['split','name']).auc.mean().unstack(); W1a.to_csv(f'{R}/T1_per_split_main.csv')
@@ -56,7 +56,7 @@ for i in range(H.shape[0]):
     for j in range(H.shape[1]):
         v=H.values[i,j]
         if not np.isnan(v): ax.text(j,i,f'{v:.1f}',ha='center',va='center',fontsize=5,color='w' if v<0.6 else 'k')
-plt.colorbar(im,ax=ax,label='success rate (XX or YX)'); ax.set_xlabel('solvent (sorted by Hansen δH)'); ax.set_ylabel('Pillong cluster')
+plt.colorbar(im,ax=ax,label='success rate (XX or YX)'); ax.set_xlabel('solvent (sorted by Hansen δH)'); ax.set_ylabel('structural cluster')
 plt.savefig(f'{FIG}/fig7_heatmap_cluster_solvent.png'); plt.close()
 # Heatmap: Nemenyi p for T2
 import scikit_posthocs as sp

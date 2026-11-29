@@ -35,6 +35,8 @@ python src/wp8_importance.py       # descriptor-group ablation, permutation impo
 python src/wp10_extend.py          # extend 5-seed feature ablations to all 10 seeds (T1 and T2)
 python src/wp11_merge_t2.py        # merge all T2 predictions into summary tables
 python src/wp12_within_molecule.py # trial-level vs within-molecule (solvent-ranking) AUC, incl. no-ML priors
+python src/wp13_purity_regression_perfold.py # purity sensitivity and continuous target, per-fold metrics
+python src/wp14_label_agreement.py # label agreement between similar molecule pairs
 python src/wp9_savings.py          # experiment-saving simulation incl. no-ML solvent and solubility-class priors
 python src/figures.py; python src/figures2.py; python src/figures3.py; python src/figures4.py; python src/figures5.py
 ```
