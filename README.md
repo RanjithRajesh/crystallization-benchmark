@@ -38,7 +38,7 @@ python src/wp12_within_molecule.py # trial-level vs within-molecule (solvent-ran
 python src/wp13_purity_regression_perfold.py # purity sensitivity and continuous target, per-fold metrics
 python src/wp14_label_agreement.py # label agreement between similar molecule pairs
 python src/wp9_savings.py          # experiment-saving simulation incl. no-ML solvent and solubility-class priors
-python src/figures.py; python src/figures2.py; python src/figures3.py; python src/figures4.py; python src/figures5.py
+python src/figures.py; python src/figures2.py; python src/figures3.py; python src/figures4.py; python src/figures5.py; python src/figures6.py
 ```
 Precomputed outputs are in `results/`, `pretrained_out/` and `figures/`, so every figure and table can be checked without re-running the models.
 `src/wp1_benchmark.py` reproduces `data/` byte for byte.
