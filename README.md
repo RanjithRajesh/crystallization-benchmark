@@ -32,8 +32,11 @@ python src/wp6_review.py           # applicability domain, conformal prediction,
 python src/run_pretrained.py       # TabPFN v2, Chemprop, CheMeleon, MiniMol, MolFormer, COD-vs-ZINC proxy (GPU/Apple-silicon recommended)
 python src/wp7_merge.py            # merge pretrained-model results
 python src/wp8_importance.py       # descriptor-group ablation, permutation importance, SHAP
-python src/wp9_savings.py          # experiment-saving simulation
-python src/figures.py; python src/figures2.py; python src/figures3.py
+python src/wp10_extend.py          # extend 5-seed feature ablations to all 10 seeds (T1 and T2)
+python src/wp11_merge_t2.py        # merge all T2 predictions into summary tables
+python src/wp12_within_molecule.py # trial-level vs within-molecule (solvent-ranking) AUC, incl. no-ML priors
+python src/wp9_savings.py          # experiment-saving simulation incl. no-ML solvent and solubility-class priors
+python src/figures.py; python src/figures2.py; python src/figures3.py; python src/figures4.py; python src/figures5.py
 ```
 Precomputed outputs are in `results/`, `pretrained_out/` and `figures/`, so every figure and table can be checked without re-running the models.
 `src/wp1_benchmark.py` reproduces `data/` byte for byte.

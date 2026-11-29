@@ -1,0 +1,16 @@
+,,auc_trial,auc_trial,auc_within_molecule,auc_within_molecule
+,,mean,std,mean,std
+model,feat,,,,
+LightGBM,mol+onehot,0.721,0.01,0.609,0.015
+LightGBM,mol+solvdesc,0.731,0.01,0.618,0.007
+LightGBM,mol+solvdesc+morgan,0.729,0.014,0.623,0.013
+LightGBM,mol+solvdesc+solclass,0.747,0.011,0.649,0.006
+LightGBM,mol_only,0.712,0.012,0.5,0.0
+LightGBM,solvdesc_only,0.573,0.003,0.621,0.006
+LogReg,mol+solvdesc,0.709,0.006,0.596,0.008
+MLP,mol+solvdesc,0.7,0.014,0.598,0.01
+No ML,solvent prior,0.573,0.003,0.621,0.006
+No ML,solvent x solubility-class prior,0.63,0.004,0.656,0.003
+PerSolventRF,mol+onehot,0.726,0.006,0.584,0.007
+RF,mol+solvdesc,0.725,0.011,0.613,0.009
+SolventPrior,mol+onehot,0.573,0.003,0.621,0.006

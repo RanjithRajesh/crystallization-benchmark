@@ -1,0 +1,13 @@
+model,feat,mean,std,count
+LightGBM,mol+solvdesc+solclass,0.747,0.011,10
+LightGBM,mol+solvdesc,0.731,0.01,10
+LightGBM,mol+solvdesc+morgan,0.729,0.014,10
+PerSolventRF,mol+onehot,0.726,0.006,10
+RF,mol+solvdesc,0.725,0.011,10
+LightGBM,mol+onehot,0.721,0.01,10
+LightGBM,mol_only,0.712,0.012,10
+LogReg,mol+solvdesc,0.709,0.006,10
+MLP,mol+solvdesc,0.7,0.014,10
+NoML,solvent x solclass prior,0.63,0.004,10
+LightGBM,solvdesc_only,0.573,0.003,10
+SolventPrior,mol+onehot,0.573,0.003,10
