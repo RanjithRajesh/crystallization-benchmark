@@ -27,7 +27,7 @@ def cd_diagram(W,title,fn,lower_better=False):
     plt.savefig(fn); plt.close(); return rk,cd
 # T2 CD
 F=pd.read_csv(f'{R}/T2_all_per_fold.csv')
-main={('LightGBM','rdkit2d+morgan'):'LightGBM',('RF','rdkit2d+morgan'):'RF',('LogReg','rdkit2d+morgan'):'LogReg',('kNN-Tanimoto','morgan_bit'):'kNN-Tanimoto',('SVM-Tanimoto','morgan_bit'):'SVM-Tanimoto',('MLP','rdkit2d+morgan'):'MLP',('TabPFNv2','rdkit2d'):'TabPFN v2',('Chemprop','graph'):'Chemprop (GNN)',('CheMeleon','graph'):'CheMeleon (GNN, pretrained)',('LightGBM','minimol'):'MiniMol + LightGBM',('LightGBM','molformer'):'MolFormer + LightGBM',('LightGBM','rdkit2d+proxy'):'LightGBM + COD/ZINC prior'}
+main={('LightGBM','rdkit2d+morgan'):'LightGBM',('RF','rdkit2d+morgan'):'RF',('LogReg','rdkit2d+morgan'):'LogReg',('kNN-Tanimoto','morgan_bit'):'kNN-Tanimoto',('SVM-Tanimoto','morgan_bit'):'SVM-Tanimoto',('MLP','rdkit2d+morgan'):'MLP',('TabPFNv2','rdkit2d'):'TabPFN v2',('Chemprop','graph'):'Chemprop (GNN)',('CheMeleon','graph'):'CheMeleon (GNN, pretrained)',('LightGBM','minimol'):'MiniMol + LightGBM',('LightGBM','molformer'):'MoLFormer + LightGBM',('LightGBM','rdkit2d+proxy'):'LightGBM + COD/ZINC prior'}
 F['name']=[main.get((m,f)) for m,f in zip(F.model,F.feat)]; F=F[F.name.notna()&(F.scheme=='scaffold')]
 W2=F.groupby(['split','name']).auc.mean().unstack(); cd_diagram(W2,'T2: molecule crystallization propensity (ROC-AUC ranks)',f'{FIG}/fig5_cd_T2.png')
 # T1 CD (10 seeds if ext present)
