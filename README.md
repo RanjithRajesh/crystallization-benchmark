@@ -1,6 +1,6 @@
-# Crystallization outcome prediction for small organic molecules: a rigorous benchmark
+# Predicting Crystallinity of Small Organic Molecules Using Machine Learning: A Scaffold-Stratified Comparative Study
 
-Code, data, splits and results for the manuscript (JCIM, in preparation).
+Code, data, splits and results for the manuscript by R. Rajesh, D. D, G. R and K. Padmakumar (submitted to the *Journal of Chemical Information and Modeling*).
 
 ## Data
 `data/raw/pillong2017_crystallization.csv` holds the crystallization screen published by
@@ -51,6 +51,10 @@ Precomputed outputs are in `results/`, `pretrained_out/` and `figures/`, so ever
 | `results/` | per-fold predictions, summaries, statistical tests |
 | `pretrained_out/` | outputs of `run_pretrained.py` |
 | `figures/` | all manuscript and SI figures |
+
+## Citation
+If you use this benchmark, please cite the manuscript above (full reference to be added on publication) and the original screen:
+Pillong, M. et al. A Publicly Available Crystallisation Data Set and Its Application in Machine Learning. *CrystEngComm* **2017**, 19, 3737–3745. https://doi.org/10.1039/C7CE00738H
 
 ## License
 Code: MIT. Data: see the original publication.
