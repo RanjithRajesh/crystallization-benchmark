@@ -1,4 +1,4 @@
-# Predicting Crystallinity of Small Organic Molecules Using Machine Learning: A Scaffold-Stratified Comparative Study
+# Machine Learning Prediction of Small-Molecule Crystallinity: A Scaffold-Stratified Comparative Study
 
 Code, data, splits and results for the manuscript by R. Rajesh, D. D, G. R and K. Padmakumar (submitted to the *Journal of Chemical Information and Modeling*).
 
