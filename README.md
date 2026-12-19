@@ -57,6 +57,4 @@ If you use this benchmark, please cite the manuscript above (full reference to b
 Pillong, M. et al. A Publicly Available Crystallisation Data Set and Its Application in Machine Learning. *CrystEngComm* **2017**, 19, 3737–3745. https://doi.org/10.1039/C7CE00738H
 
 ## License
-- **Code** (`src/`): MIT License, see [`LICENSE`](LICENSE).
-- **Data** (processed data, splits, features, results and figures in `data/`, `results/`, `pretrained_out/` and `figures/`): Creative Commons Attribution 4.0 International (CC BY 4.0), see [`LICENSE-DATA`](LICENSE-DATA).
-- **Raw screen** (`data/raw/`): from Pillong *et al.*, *CrystEngComm* 2017, 19, 3737; redistributed under the terms of that publication. Please cite it.
+Code: MIT. Data: see the original publication.
